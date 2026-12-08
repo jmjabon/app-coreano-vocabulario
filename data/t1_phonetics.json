@@ -1,0 +1,125 @@
+{
+  "blocks": [
+    {
+      "id": "ph_b1",
+      "title": "Bloque 1 · El Batchim y los Enlaces",
+      "subtitle": "Cómo se leen las consonantes finales y cómo cambian de sonido",
+      "topics": [
+        {
+          "id": "ph_b1_t1",
+          "title": "1.1 Consonante Final (Batchim Simple)",
+          "items": [
+            {
+              "id": "ph_01",
+              "pattern": "집",
+              "meaning": "Casa · Batchim ㅂ → [p] cortada",
+              "reading": "[집] (jip)",
+              "mnemonic": "Al final de sílaba, ㅂ y ㅍ se pronuncian cerrando los labios sin soltar aire.",
+              "pieces": ["ㅈ", "ㅣ", "ㅂ"],
+              "distractors": ["ㅊ", "ㅓ", "ㅁ", "ㅍ"],
+              "context": {
+                "word": "집에",
+                "pieces": ["ㅈ", "ㅣ", "ㅂ", "ㅇ", "ㅔ"],
+                "meaning": "A casa / En casa",
+                "pronunciation": "[지베]",
+                "rule": "Al ir seguida de una vocal (에), la ㅂ final salta y suena como 'b' suave.",
+                "options": ["[지베]", "[지페]", "[지메]", "[집에]"]
+              }
+            },
+            {
+              "id": "ph_02",
+              "pattern": "책",
+              "meaning": "Libro · Batchim ㄱ → [k] cortada",
+              "reading": "[책] (chaek)",
+              "mnemonic": "ㄱ, ㅋ y ㄲ al final bloquean la garganta en seco sin explosión.",
+              "pieces": ["ㅊ", "ㅐ", "ㄱ"],
+              "distractors": ["ㅈ", "ㅔ", "ㅋ", "ㄴ"],
+              "context": {
+                "word": "책이",
+                "pieces": ["ㅊ", "ㅐ", "ㄱ", "ㅇ", "ㅣ"],
+                "meaning": "El libro (sujeto)",
+                "pronunciation": "[채기]",
+                "rule": "La ㄱ final se enlaza con la vocal 이 y suena como 'g' suave.",
+                "options": ["[채기]", "[채키]", "[채니]", "[책이]"]
+              }
+            },
+            {
+              "id": "ph_03",
+              "pattern": "물",
+              "meaning": "Agua · Batchim ㄹ → [l]",
+              "reading": "[물] (mul)",
+              "mnemonic": "Mientras que al principio ㄹ suena 'r' suave, en el suelo del bloque siempre suena 'l'.",
+              "pieces": ["ㅁ", "ㅜ", "ㄹ"],
+              "distractors": ["ㅂ", "ㅗ", "ㄴ", "ㄷ"],
+              "context": {
+                "word": "물을",
+                "pieces": ["ㅁ", "ㅜ", "ㄹ", "ㅇ", "ㅡ", "ㄹ"],
+                "meaning": "El agua (objeto directo)",
+                "pronunciation": "[무를]",
+                "rule": "La primera ㄹ sube entre vocales y suena 'r' suave; la última queda abajo como 'l'.",
+                "options": ["[무를]", "[물을]", "[무늘]", "[무들]"]
+              }
+            },
+            {
+              "id": "ph_04",
+              "pattern": "꽃",
+              "meaning": "Flor · Batchim ㅊ → [t] cortada",
+              "reading": "[꼳] (kkot)",
+              "mnemonic": "ㅅ, ㅆ, ㅈ, ㅊ, ㄷ y ㅌ al final de sílaba se neutralizan todas en una 't' muda.",
+              "pieces": ["ㄲ", "ㅗ", "ㅊ"],
+              "distractors": ["ㄱ", "ㅜ", "ㅈ", "ㅅ"],
+              "context": {
+                "word": "꽃이",
+                "pieces": ["ㄲ", "ㅗ", "ㅊ", "ㅇ", "ㅣ"],
+                "meaning": "La flor (sujeto)",
+                "pronunciation": "[꼬치]",
+                "rule": "Al enlazarse con la vocal 이, la ㅊ recupera su sonido original aspirado 'ch'.",
+                "options": ["[꼬치]", "[꼬디]", "[꼬시]", "[꼬지]"]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ph_b1_t2",
+          "title": "1.2 Asimilación Nasal (El secreto de -습니다)",
+          "items": [
+            {
+              "id": "ph_05",
+              "pattern": "ㅂ + ㄴ → ㅁ",
+              "meaning": "Regla nasal · B delante de N pasa a M",
+              "reading": "[ㅁ + ㄴ]",
+              "mnemonic": "Por comodidad al hablar, los labios cerrados de ㅂ se convierten en 'm' antes de 'n'.",
+              "pieces": ["ㅂ", "ㄴ", "ㅁ"],
+              "distractors": ["ㅍ", "ㄹ", "ㅇ", "ㄱ"],
+              "context": {
+                "word": "합니다",
+                "pieces": ["ㅎ", "ㅏ", "ㅂ", "ㄴ", "ㅣ", "ㄷ", "ㅏ"],
+                "meaning": "Hago / Hace (formal)",
+                "pronunciation": "[함니다]",
+                "rule": "Por eso todos los verbos formales en -습니다 se pronuncian [-슴니다].",
+                "options": ["[함니다]", "[합니다]", "[한니다]", "[할니다]"]
+              }
+            },
+            {
+              "id": "ph_06",
+              "pattern": "ㄱ + ㄴ → ㅇ",
+              "meaning": "Regla nasal · K delante de N pasa a NG",
+              "reading": "[ㅇ + ㄴ]",
+              "mnemonic": "Una 'k' seguida de 'n' se nasaliza como 'ng' (como en 'sing').",
+              "pieces": ["ㄱ", "ㄴ", "ㅇ"],
+              "distractors": ["ㅋ", "ㅁ", "ㄹ", "ㄷ"],
+              "context": {
+                "word": "한국말",
+                "pieces": ["ㅎ", "ㅏ", "ㄴ", "ㄱ", "ㅜ", "ㄱ", "ㅁ", "ㅏ", "ㄹ"],
+                "meaning": "Idioma coreano (hablado)",
+                "pronunciation": "[한궁말]",
+                "rule": "La ㄱ de 국 choca contra la ㅁ de 말 y se transforma en el sonido nasal 'ng'.",
+                "options": ["[한궁말]", "[한국말]", "[한군말]", "[한구말]"]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

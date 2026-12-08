@@ -1,0 +1,92 @@
+{
+  "targetTotal": 800,
+  "blocks": [
+    {
+      "id": "t1_b1",
+      "title": "Bloque 1 · Primeros Pasos",
+      "subtitle": "50 palabras esenciales para empezar a comunicarte",
+      "topics": [
+        {
+          "id": "t1_b1_t1",
+          "title": "1.1 Saludos y Cortesía",
+          "words": [
+            { "id": "v001", "hangul": "안녕하세요", "romaji": "annyeonghaseyo", "spanish": "Hola (formal)", "pos": "expresión", "polite": null },
+            { "id": "v002", "hangul": "감사합니다", "romaji": "gamsahamnida", "spanish": "Muchas gracias", "pos": "expresión", "polite": null },
+            { "id": "v003", "hangul": "죄송합니다", "romaji": "joesonghamnida", "spanish": "Lo siento / Disculpe", "pos": "expresión", "polite": null },
+            { "id": "v004", "hangul": "네", "romaji": "ne", "spanish": "Sí", "pos": "expresión", "polite": null },
+            { "id": "v005", "hangul": "아니요", "romaji": "aniyo", "spanish": "No", "pos": "expresión", "polite": null },
+            { "id": "v006", "hangul": "안녕히 가세요", "romaji": "annyeonghi gaseyo", "spanish": "Adiós (al que se va)", "pos": "expresión", "polite": null },
+            { "id": "v007", "hangul": "안녕히 계세요", "romaji": "annyeonghi gyeseyo", "spanish": "Adiós (al que se queda)", "pos": "expresión", "polite": null },
+            { "id": "v008", "hangul": "반갑습니다", "romaji": "bangapseumnida", "spanish": "Encantado de conocerte", "pos": "expresión", "polite": null },
+            { "id": "v009", "hangul": "괜찮아요", "romaji": "gwaenchanayo", "spanish": "Está bien / No pasa nada", "pos": "expresión", "polite": null },
+            { "id": "v010", "hangul": "주세요", "romaji": "juseyo", "spanish": "Por favor, deme...", "pos": "verbo", "polite": "주세요" }
+          ]
+        },
+        {
+          "id": "t1_b1_t2",
+          "title": "1.2 Personas y Pronombres",
+          "words": [
+            { "id": "v011", "hangul": "저", "romaji": "jeo", "spanish": "Yo (humilde/formal)", "pos": "pronombre", "polite": null },
+            { "id": "v012", "hangul": "나", "romaji": "na", "spanish": "Yo (informal)", "pos": "pronombre", "polite": null },
+            { "id": "v013", "hangul": "사람", "romaji": "saram", "spanish": "Persona", "pos": "sustantivo", "polite": null },
+            { "id": "v014", "hangul": "친구", "romaji": "chingu", "spanish": "Amigo / Amiga", "pos": "sustantivo", "polite": null },
+            { "id": "v015", "hangul": "선생님", "romaji": "seonsaengnim", "spanish": "Profesor / Profesora", "pos": "sustantivo", "polite": null },
+            { "id": "v016", "hangul": "학생", "romaji": "haksaeng", "spanish": "Estudiante", "pos": "sustantivo", "polite": null },
+            { "id": "v017", "hangul": "한국 사람", "romaji": "hanguk saram", "spanish": "Persona coreana", "pos": "sustantivo", "polite": null },
+            { "id": "v018", "hangul": "스페인 사람", "romaji": "seupein saram", "spanish": "Persona española", "pos": "sustantivo", "polite": null },
+            { "id": "v019", "hangul": "이름", "romaji": "ireum", "spanish": "Nombre", "pos": "sustantivo", "polite": null },
+            { "id": "v020", "hangul": "우리", "romaji": "uri", "spanish": "Nosotros / Nuestro", "pos": "pronombre", "polite": null }
+          ]
+        },
+        {
+          "id": "t1_b1_t3",
+          "title": "1.3 Lugares Básicos",
+          "words": [
+            { "id": "v021", "hangul": "집", "romaji": "jip", "spanish": "Casa", "pos": "sustantivo", "polite": null },
+            { "id": "v022", "hangul": "학교", "romaji": "hakgyo", "spanish": "Escuela / Colegio", "pos": "sustantivo", "polite": null },
+            { "id": "v023", "hangul": "회사", "romaji": "hoesa", "spanish": "Empresa / Oficina", "pos": "sustantivo", "polite": null },
+            { "id": "v024", "hangul": "식당", "romaji": "sikdang", "spanish": "Restaurante", "pos": "sustantivo", "polite": null },
+            { "id": "v025", "hangul": "카페", "romaji": "kape", "spanish": "Cafetería", "pos": "sustantivo", "polite": null },
+            { "id": "v026", "hangul": "병원", "romaji": "byeongwon", "spanish": "Hospital / Clínica", "pos": "sustantivo", "polite": null },
+            { "id": "v027", "hangul": "은행", "romaji": "eunhaeng", "spanish": "Banco", "pos": "sustantivo", "polite": null },
+            { "id": "v028", "hangul": "화장실", "romaji": "hwajangsil", "spanish": "Baño / Aseo", "pos": "sustantivo", "polite": null },
+            { "id": "v029", "hangul": "한국", "romaji": "hanguk", "spanish": "Corea del Sur", "pos": "sustantivo", "polite": null },
+            { "id": "v030", "hangul": "여기", "romaji": "yeogi", "spanish": "Aquí", "pos": "pronombre", "polite": null }
+          ]
+        },
+        {
+          "id": "t1_b1_t4",
+          "title": "1.4 Objetos y Comida Diaria",
+          "words": [
+            { "id": "v031", "hangul": "물", "romaji": "mul", "spanish": "Agua", "pos": "sustantivo", "polite": null },
+            { "id": "v032", "hangul": "밥", "romaji": "bap", "spanish": "Arroz cocido / Comida", "pos": "sustantivo", "polite": null },
+            { "id": "v033", "hangul": "빵", "romaji": "ppang", "spanish": "Pan", "pos": "sustantivo", "polite": null },
+            { "id": "v034", "hangul": "책", "romaji": "chaek", "spanish": "Libro", "pos": "sustantivo", "polite": null },
+            { "id": "v035", "hangul": "가방", "romaji": "gabang", "spanish": "Mochila / Bolso", "pos": "sustantivo", "polite": null },
+            { "id": "v036", "hangul": "휴대폰", "romaji": "hyudaepon", "spanish": "Teléfono móvil", "pos": "sustantivo", "polite": null },
+            { "id": "v037", "hangul": "돈", "romaji": "don", "spanish": "Dinero", "pos": "sustantivo", "polite": null },
+            { "id": "v038", "hangul": "시간", "romaji": "sigan", "spanish": "Tiempo / Hora", "pos": "sustantivo", "polite": null },
+            { "id": "v039", "hangul": "한국어", "romaji": "hangugeo", "spanish": "Idioma coreano", "pos": "sustantivo", "polite": null },
+            { "id": "v040", "hangul": "뭐", "romaji": "mwo", "spanish": "Qué", "pos": "pronombre", "polite": null }
+          ]
+        },
+        {
+          "id": "t1_b1_t5",
+          "title": "1.5 Verbos Esenciales",
+          "words": [
+            { "id": "v041", "hangul": "가다", "romaji": "gada", "spanish": "Ir", "pos": "verbo", "polite": "가요" },
+            { "id": "v042", "hangul": "오다", "romaji": "oda", "spanish": "Venir", "pos": "verbo", "polite": "와요" },
+            { "id": "v043", "hangul": "먹다", "romaji": "meokda", "spanish": "Comer", "pos": "verbo", "polite": "먹어요" },
+            { "id": "v044", "hangul": "마시다", "romaji": "masida", "spanish": "Beber", "pos": "verbo", "polite": "마셔요" },
+            { "id": "v045", "hangul": "보다", "romaji": "boda", "spanish": "Ver / Mirar", "pos": "verbo", "polite": "봐요" },
+            { "id": "v046", "hangul": "하다", "romaji": "hada", "spanish": "Hacer", "pos": "verbo", "polite": "해요" },
+            { "id": "v047", "hangul": "있다", "romaji": "itda", "spanish": "Haber / Tener / Estar", "pos": "verbo", "polite": "있어요" },
+            { "id": "v048", "hangul": "없다", "romaji": "eopda", "spanish": "No haber / No tener", "pos": "verbo", "polite": "없어요" },
+            { "id": "v049", "hangul": "자다", "romaji": "jada", "spanish": "Dormir", "pos": "verbo", "polite": "자요" },
+            { "id": "v050", "hangul": "공부하다", "romaji": "gongbuhada", "spanish": "Estudiar", "pos": "verbo", "polite": "공부해요" }
+          ]
+        }
+      ]
+    }
+  ]
+}

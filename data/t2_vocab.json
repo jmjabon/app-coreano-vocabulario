@@ -1,0 +1,22 @@
+{
+  "targetTotal": 1000,
+  "blocks": [
+    {
+      "id": "t2_b1",
+      "title": "Bloque 1 · Nivel 2 (En preparación)",
+      "subtitle": "Vocabulario intermedio-básico TOPIK I",
+      "topics": [
+        {
+          "id": "t2_b1_t1",
+          "title": "1.1 Vida Cotidiana y Ciudad",
+          "words": [
+            { "id": "t2_v001", "hangul": "지하철", "romaji": "jihacheol", "spanish": "Metro (transporte)", "pos": "sustantivo", "polite": null },
+            { "id": "t2_v002", "hangul": "공항", "romaji": "gonghang", "spanish": "Aeropuerto", "pos": "sustantivo", "polite": null },
+            { "id": "t2_v003", "hangul": "약속", "romaji": "yaksok", "spanish": "Promesa / Cita", "pos": "sustantivo", "polite": null },
+            { "id": "t2_v004", "hangul": "날씨", "romaji": "nalssi", "spanish": "Clima / Tiempo atmosférico", "pos": "sustantivo", "polite": null }
+          ]
+        }
+      ]
+    }
+  ]
+}

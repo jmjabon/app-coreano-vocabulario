@@ -1,0 +1,26 @@
+{
+  "appTitle": "Hangul & TOPIK",
+  "defaultLevel": "t1",
+  "levels": [
+    {
+      "id": "t1",
+      "label": "TOPIK 1",
+      "badge": "TOPIK I · Nivel 1",
+      "subtitle": "Base esencial · Objetivo 800 palabras y Fonética",
+      "accent": "indigo",
+      "vocabPath": "./data/t1_vocab.json",
+      "structurePath": "./data/t1_phonetics.json",
+      "structureLabel": "Batchim y Fonética"
+    },
+    {
+      "id": "t2",
+      "label": "TOPIK 2",
+      "badge": "TOPIK I · Nivel 2",
+      "subtitle": "Nivel básico · Vocabulario y Raíces Sino-Coreanas",
+      "accent": "emerald",
+      "vocabPath": "./data/t2_vocab.json",
+      "structurePath": "./data/t2_roots.json",
+      "structureLabel": "Raíces y Compuestos"
+    }
+  ]
+}

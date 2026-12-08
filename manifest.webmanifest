@@ -1,1 +1,19 @@
-
+{
+  "name": "Hangul & TOPIK · Coreano",
+  "short_name": "Coreano",
+  "description": "Aplicación de aprendizaje de Hangul y vocabulario TOPIK optimizada para iOS y iPadOS.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5F5F7",
+  "theme_color": "#F5F5F7",
+  "icons": [
+    {
+      "src": "./icon.jpg",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

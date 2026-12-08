@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {
+      "id": "r_b1",
+      "title": "Bloque 1 · Raíces Sino-Coreanas",
+      "subtitle": "Construye familias de palabras combinando sílabas clave",
+      "topics": [
+        {
+          "id": "r_b1_t1",
+          "title": "1.1 Estudio y Lugar (학 / 실)",
+          "items": [
+            {
+              "id": "r_01",
+              "pattern": "학 (學)",
+              "meaning": "Raíz de Estudio / Aprendizaje",
+              "reading": "[학] (hak)",
+              "mnemonic": "Aparece en casi todas las palabras relacionadas con educación.",
+              "pieces": ["ㅎ", "ㅏ", "ㄱ"],
+              "distractors": ["ㅎ", "ㅓ", "ㅇ", "ㅅ"],
+              "context": {
+                "word": "학생",
+                "pieces": ["ㅎ", "ㅏ", "ㄱ", "ㅅ", "ㅐ", "ㅇ"],
+                "meaning": "Estudiante (estudio + persona)",
+                "pronunciation": "[학쌩]",
+                "rule": "Después de batchim ㄱ, la ㅅ de 생 se pronuncia tensa como ㅆ.",
+                "options": ["[학쌩]", "[학생]", "[항생]", "[하생]"]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
