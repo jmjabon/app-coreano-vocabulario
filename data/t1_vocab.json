@@ -87,6 +87,1311 @@
           ]
         }
       ]
+    },
+    {
+  "id": "t1_b2",
+  "title": "Bloque 2 · Números y Contadores",
+  "subtitle": "Sistemas numéricos nativo y sino-coreano con sus contadores esenciales",
+  "topics": [
+    {
+      "id": "t1_b2_t1",
+      "title": "2.1 Números Nativos I (1 al 10)",
+      "words": [
+        { "id": "v051", "hangul": "하나", "romaji": "hana", "spanish": "Uno (nativo)", "pos": "número", "polite": null },
+        { "id": "v052", "hangul": "둘", "romaji": "dul", "spanish": "Dos (nativo)", "pos": "número", "polite": null },
+        { "id": "v053", "hangul": "셋", "romaji": "set", "spanish": "Tres (nativo)", "pos": "número", "polite": null },
+        { "id": "v054", "hangul": "넷", "romaji": "net", "spanish": "Cuatro (nativo)", "pos": "número", "polite": null },
+        { "id": "v055", "hangul": "다섯", "romaji": "daseot", "spanish": "Cinco (nativo)", "pos": "número", "polite": null },
+        { "id": "v056", "hangul": "여섯", "romaji": "yeoseot", "spanish": "Seis (nativo)", "pos": "número", "polite": null },
+        { "id": "v057", "hangul": "일곱", "romaji": "ilgop", "spanish": "Siete (nativo)", "pos": "número", "polite": null },
+        { "id": "v058", "hangul": "여덟", "romaji": "yeodeol", "spanish": "Ocho (nativo)", "pos": "número", "polite": null },
+        { "id": "v059", "hangul": "아홉", "romaji": "ahop", "spanish": "Nueve (nativo)", "pos": "número", "polite": null },
+        { "id": "v060", "hangul": "열", "romaji": "yeol", "spanish": "Diez (nativo)", "pos": "número", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b2_t2",
+      "title": "2.2 Números Nativos II y Formas Cortas",
+      "words": [
+        { "id": "v061", "hangul": "스물", "romaji": "seumul", "spanish": "Veinte (nativo)", "pos": "número", "polite": null },
+        { "id": "v062", "hangul": "서른", "romaji": "seoreun", "spanish": "Treinta (nativo)", "pos": "número", "polite": null },
+        { "id": "v063", "hangul": "마흔", "romaji": "maheun", "spanish": "Cuarenta (nativo)", "pos": "número", "polite": null },
+        { "id": "v064", "hangul": "쉰", "romaji": "swin", "spanish": "Cincuenta (nativo)", "pos": "número", "polite": null },
+        { "id": "v065", "hangul": "한", "romaji": "han", "spanish": "Un / Una (ante contador)", "pos": "número", "polite": null },
+        { "id": "v066", "hangul": "두", "romaji": "du", "spanish": "Dos (ante contador)", "pos": "número", "polite": null },
+        { "id": "v067", "hangul": "세", "romaji": "se", "spanish": "Tres (ante contador)", "pos": "número", "polite": null },
+        { "id": "v068", "hangul": "네", "romaji": "ne", "spanish": "Cuatro (ante contador)", "pos": "número", "polite": null },
+        { "id": "v069", "hangul": "스무", "romaji": "seumu", "spanish": "Veinte (ante contador)", "pos": "número", "polite": null },
+        { "id": "v070", "hangul": "몇", "romaji": "myeot", "spanish": "Cuántos / Qué (número)", "pos": "pronombre", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b2_t3",
+      "title": "2.3 Números Sino-Coreanos I (0 al 9)",
+      "words": [
+        { "id": "v071", "hangul": "영", "romaji": "yeong", "spanish": "Cero (sino-coreano)", "pos": "número", "polite": null },
+        { "id": "v072", "hangul": "일", "romaji": "il", "spanish": "Uno (sino-coreano)", "pos": "número", "polite": null },
+        { "id": "v073", "hangul": "이", "romaji": "i", "spanish": "Dos (sino-coreano)", "pos": "número", "polite": null },
+        { "id": "v074", "hangul": "삼", "romaji": "sam", "spanish": "Tres (sino-coreano)", "pos": "número", "polite": null },
+        { "id": "v075", "hangul": "사", "romaji": "sa", "spanish": "Cuatro (sino-coreano)", "pos": "número", "polite": null },
+        { "id": "v076", "hangul": "오", "romaji": "o", "spanish": "Cinco (sino-coreano)", "pos": "número", "polite": null },
+        { "id": "v077", "hangul": "육", "romaji": "yuk", "spanish": "Seis (sino-coreano)", "pos": "número", "polite": null },
+        { "id": "v078", "hangul": "칠", "romaji": "chil", "spanish": "Siete (sino-coreano)", "pos": "número", "polite": null },
+        { "id": "v079", "hangul": "팔", "romaji": "pal", "spanish": "Ocho (sino-coreano)", "pos": "número", "polite": null },
+        { "id": "v080", "hangul": "구", "romaji": "gu", "spanish": "Nueve (sino-coreano)", "pos": "número", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b2_t4",
+      "title": "2.4 Números Sino-Coreanos II (Cifras Grandes)",
+      "words": [
+        { "id": "v081", "hangul": "십", "romaji": "sip", "spanish": "Diez (sino-coreano)", "pos": "número", "polite": null },
+        { "id": "v082", "hangul": "이십", "romaji": "isip", "spanish": "Veinte (sino-coreano)", "pos": "número", "polite": null },
+        { "id": "v083", "hangul": "삼십", "romaji": "samsip", "spanish": "Treinta (sino-coreano)", "pos": "número", "polite": null },
+        { "id": "v084", "hangul": "오십", "romaji": "osip", "spanish": "Cincuenta (sino-coreano)", "pos": "número", "polite": null },
+        { "id": "v085", "hangul": "백", "romaji": "baek", "spanish": "Cien (100)", "pos": "número", "polite": null },
+        { "id": "v086", "hangul": "천", "romaji": "cheon", "spanish": "Mil (1.000)", "pos": "número", "polite": null },
+        { "id": "v087", "hangul": "만", "romaji": "man", "spanish": "Diez mil (10.000)", "pos": "número", "polite": null },
+        { "id": "v088", "hangul": "번호", "romaji": "beonho", "spanish": "Número (teléfono, fila)", "pos": "sustantivo", "polite": null },
+        { "id": "v089", "hangul": "숫자", "romaji": "sutja", "spanish": "Cifra / Número", "pos": "sustantivo", "polite": null },
+        { "id": "v090", "hangul": "반", "romaji": "ban", "spanish": "Mitad / Medio", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b2_t5",
+      "title": "2.5 Contadores Básicos y Unidades",
+      "words": [
+        { "id": "v091", "hangul": "개", "romaji": "gae", "spanish": "Contador de objetos/cosas", "pos": "sustantivo", "polite": null },
+        { "id": "v092", "hangul": "명", "romaji": "myeong", "spanish": "Contador de personas", "pos": "sustantivo", "polite": null },
+        { "id": "v093", "hangul": "잔", "romaji": "jan", "spanish": "Contador de tazas/vasos", "pos": "sustantivo", "polite": null },
+        { "id": "v094", "hangul": "병", "romaji": "byeong", "spanish": "Contador de botellas", "pos": "sustantivo", "polite": null },
+        { "id": "v095", "hangul": "권", "romaji": "gwon", "spanish": "Contador de libros/tomos", "pos": "sustantivo", "polite": null },
+        { "id": "v096", "hangul": "마리", "romaji": "mari", "spanish": "Contador de animales", "pos": "sustantivo", "polite": null },
+        { "id": "v097", "hangul": "살", "romaji": "sal", "spanish": "Contador de edad (años)", "pos": "sustantivo", "polite": null },
+        { "id": "v098", "hangul": "시", "romaji": "si", "spanish": "Hora (en punto)", "pos": "sustantivo", "polite": null },
+        { "id": "v099", "hangul": "분", "romaji": "bun", "spanish": "Minuto / Persona (cortés)", "pos": "sustantivo", "polite": null },
+        { "id": "v100", "hangul": "원", "romaji": "won", "spanish": "Won (moneda coreana)", "pos": "sustantivo", "polite": null }
+      ]
     }
+  ]
+},
+{
+  "id": "t1_b3",
+  "title": "Bloque 3 · Tiempo y Calendario",
+  "subtitle": "Días de la semana, meses, partes del día y adverbios temporales esenciales",
+  "topics": [
+    {
+      "id": "t1_b3_t1",
+      "title": "3.1 Días de la Semana",
+      "words": [
+        { "id": "v101", "hangul": "월요일", "romaji": "woryoil", "spanish": "Lunes", "pos": "sustantivo", "polite": null },
+        { "id": "v102", "hangul": "화요일", "romaji": "hwayoil", "spanish": "Martes", "pos": "sustantivo", "polite": null },
+        { "id": "v103", "hangul": "수요일", "romaji": "suyoil", "spanish": "Miércoles", "pos": "sustantivo", "polite": null },
+        { "id": "v104", "hangul": "목요일", "romaji": "mogyoil", "spanish": "Jueves", "pos": "sustantivo", "polite": null },
+        { "id": "v105", "hangul": "금요일", "romaji": "geumyoil", "spanish": "Viernes", "pos": "sustantivo", "polite": null },
+        { "id": "v106", "hangul": "토요일", "romaji": "toyoil", "spanish": "Sábado", "pos": "sustantivo", "polite": null },
+        { "id": "v107", "hangul": "일요일", "romaji": "iryoil", "spanish": "Domingo", "pos": "sustantivo", "polite": null },
+        { "id": "v108", "hangul": "주말", "romaji": "jumal", "spanish": "Fin de semana", "pos": "sustantivo", "polite": null },
+        { "id": "v109", "hangul": "평일", "romaji": "pyeongil", "spanish": "Día laborable / Entre semana", "pos": "sustantivo", "polite": null },
+        { "id": "v110", "hangul": "무슨 요일", "romaji": "museun yoil", "spanish": "Qué día de la semana", "pos": "expresión", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b3_t2",
+      "title": "3.2 Meses del Año I (Enero a Junio)",
+      "words": [
+        { "id": "v111", "hangul": "일월", "romaji": "irwol", "spanish": "Enero", "pos": "sustantivo", "polite": null },
+        { "id": "v112", "hangul": "이월", "romaji": "iwol", "spanish": "Febrero", "pos": "sustantivo", "polite": null },
+        { "id": "v113", "hangul": "삼월", "romaji": "samwol", "spanish": "Marzo", "pos": "sustantivo", "polite": null },
+        { "id": "v114", "hangul": "사월", "romaji": "sawol", "spanish": "Abril", "pos": "sustantivo", "polite": null },
+        { "id": "v115", "hangul": "오월", "romaji": "owol", "spanish": "Mayo", "pos": "sustantivo", "polite": null },
+        { "id": "v116", "hangul": "유월", "romaji": "yuwol", "spanish": "Junio", "pos": "sustantivo", "polite": null },
+        { "id": "v117", "hangul": "칠월", "romaji": "chirwol", "spanish": "Julio", "pos": "sustantivo", "polite": null },
+        { "id": "v118", "hangul": "팔월", "romaji": "parwol", "spanish": "Agosto", "pos": "sustantivo", "polite": null },
+        { "id": "v119", "hangul": "구월", "romaji": "guwol", "spanish": "Septiembre", "pos": "sustantivo", "polite": null },
+        { "id": "v120", "hangul": "시월", "romaji": "siwol", "spanish": "Octubre", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b3_t3",
+      "title": "3.3 Unidades de Tiempo y Calendario",
+      "words": [
+        { "id": "v121", "hangul": "십일월", "romaji": "sibirwol", "spanish": "Noviembre", "pos": "sustantivo", "polite": null },
+        { "id": "v122", "hangul": "십이월", "romaji": "sibiwol", "spanish": "Diciembre", "pos": "sustantivo", "polite": null },
+        { "id": "v123", "hangul": "년", "romaji": "nyeon", "spanish": "Año", "pos": "sustantivo", "polite": null },
+        { "id": "v124", "hangul": "달", "romaji": "dal", "spanish": "Mes (duración)", "pos": "sustantivo", "polite": null },
+        { "id": "v125", "hangul": "주", "romaji": "ju", "spanish": "Semana", "pos": "sustantivo", "polite": null },
+        { "id": "v126", "hangul": "일", "romaji": "il", "spanish": "Día (fecha)", "pos": "sustantivo", "polite": null },
+        { "id": "v127", "hangul": "날짜", "romaji": "naljja", "spanish": "Fecha", "pos": "sustantivo", "polite": null },
+        { "id": "v128", "hangul": "생일", "romaji": "saengil", "spanish": "Cumpleaños", "pos": "sustantivo", "polite": null },
+        { "id": "v129", "hangul": "초", "romaji": "cho", "spanish": "Segundo (tiempo)", "pos": "sustantivo", "polite": null },
+        { "id": "v130", "hangul": "동안", "romaji": "dongan", "spanish": "Durante (período)", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b3_t4",
+      "title": "3.4 Partes del Día y Referencias",
+      "words": [
+        { "id": "v131", "hangul": "아침", "romaji": "achim", "spanish": "Mañana / Desayuno", "pos": "sustantivo", "polite": null },
+        { "id": "v132", "hangul": "점심", "romaji": "jeomsim", "spanish": "Mediodía / Almuerzo", "pos": "sustantivo", "polite": null },
+        { "id": "v133", "hangul": "저녁", "romaji": "jeonyeok", "spanish": "Tarde-noche / Cena", "pos": "sustantivo", "polite": null },
+        { "id": "v134", "hangul": "밤", "romaji": "bam", "spanish": "Noche", "pos": "sustantivo", "polite": null },
+        { "id": "v135", "hangul": "낮", "romaji": "nat", "spanish": "Día (horas de luz)", "pos": "sustantivo", "polite": null },
+        { "id": "v136", "hangul": "오전", "romaji": "ojeon", "spanish": "Mañana (AM)", "pos": "sustantivo", "polite": null },
+        { "id": "v137", "hangul": "오후", "romaji": "ohu", "spanish": "Tarde (PM)", "pos": "sustantivo", "polite": null },
+        { "id": "v138", "hangul": "새벽", "romaji": "saebyeok", "spanish": "Madrugada", "pos": "sustantivo", "polite": null },
+        { "id": "v139", "hangul": "하루", "romaji": "haru", "spanish": "Un día (24 horas)", "pos": "sustantivo", "polite": null },
+        { "id": "v140", "hangul": "매일", "romaji": "maeil", "spanish": "Todos los días / Cada día", "pos": "adverbio", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b3_t5",
+      "title": "3.5 Adverbios y Expresiones Temporales",
+      "words": [
+        { "id": "v141", "hangul": "오늘", "romaji": "oneul", "spanish": "Hoy", "pos": "sustantivo", "polite": null },
+        { "id": "v142", "hangul": "어제", "romaji": "eoje", "spanish": "Ayer", "pos": "sustantivo", "polite": null },
+        { "id": "v143", "hangul": "내일", "romaji": "naeil", "spanish": "Mañana", "pos": "sustantivo", "polite": null },
+        { "id": "v144", "hangul": "모레", "romaji": "more", "spanish": "Pasado mañana", "pos": "sustantivo", "polite": null },
+        { "id": "v145", "hangul": "그저께", "romaji": "geujeokke", "spanish": "Anteayer", "pos": "sustantivo", "polite": null },
+        { "id": "v146", "hangul": "지금", "romaji": "jigeum", "spanish": "Ahora", "pos": "adverbio", "polite": null },
+        { "id": "v147", "hangul": "나중에", "romaji": "najunge", "spanish": "Más tarde / Después", "pos": "adverbio", "polite": null },
+        { "id": "v148", "hangul": "아까", "romaji": "akka", "spanish": "Hace un rato", "pos": "adverbio", "polite": null },
+        { "id": "v149", "hangul": "올해", "romaji": "olhae", "spanish": "Este año", "pos": "sustantivo", "polite": null },
+        { "id": "v150", "hangul": "언제", "romaji": "eonje", "spanish": "Cuándo", "pos": "pronombre", "polite": null }
+      ]
+    }
+  ]
+},
+{
+  "id": "t1_b4",
+  "title": "Bloque 4 · Familia, Relaciones y Profesiones",
+  "subtitle": "Miembros de la familia, vínculos personales, ocupaciones y pronombres",
+  "topics": [
+    {
+      "id": "t1_b4_t1",
+      "title": "4.1 Familia Nuclear",
+      "words": [
+        { "id": "v151", "hangul": "가족", "romaji": "gajok", "spanish": "Familia", "pos": "sustantivo", "polite": null },
+        { "id": "v152", "hangul": "부모님", "romaji": "bumonim", "spanish": "Padres", "pos": "sustantivo", "polite": null },
+        { "id": "v153", "hangul": "아버지", "romaji": "abeoji", "spanish": "Padre (formal)", "pos": "sustantivo", "polite": null },
+        { "id": "v154", "hangul": "어머니", "romaji": "eomeoni", "spanish": "Madre (formal)", "pos": "sustantivo", "polite": null },
+        { "id": "v155", "hangul": "아빠", "romaji": "appa", "spanish": "Papá", "pos": "sustantivo", "polite": null },
+        { "id": "v156", "hangul": "엄마", "romaji": "eomma", "spanish": "Mamá", "pos": "sustantivo", "polite": null },
+        { "id": "v157", "hangul": "아들", "romaji": "adeul", "spanish": "Hijo", "pos": "sustantivo", "polite": null },
+        { "id": "v158", "hangul": "딸", "romaji": "ttal", "spanish": "Hija", "pos": "sustantivo", "polite": null },
+        { "id": "v159", "hangul": "아이", "romaji": "ai", "spanish": "Niño / Hijo", "pos": "sustantivo", "polite": null },
+        { "id": "v160", "hangul": "아기", "romaji": "agi", "spanish": "Bebé", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b4_t2",
+      "title": "4.2 Hermanos y Familia Extendida",
+      "words": [
+        { "id": "v161", "hangul": "형", "romaji": "hyeong", "spanish": "Hermano mayor (de hombre)", "pos": "sustantivo", "polite": null },
+        { "id": "v162", "hangul": "오빠", "romaji": "oppa", "spanish": "Hermano mayor (de mujer)", "pos": "sustantivo", "polite": null },
+        { "id": "v163", "hangul": "누나", "romaji": "nuna", "spanish": "Hermana mayor (de hombre)", "pos": "sustantivo", "polite": null },
+        { "id": "v164", "hangul": "언니", "romaji": "eonni", "spanish": "Hermana mayor (de mujer)", "pos": "sustantivo", "polite": null },
+        { "id": "v165", "hangul": "동생", "romaji": "dongsaeng", "spanish": "Hermano/a menor", "pos": "sustantivo", "polite": null },
+        { "id": "v166", "hangul": "남동생", "romaji": "namdongsaeng", "spanish": "Hermano menor", "pos": "sustantivo", "polite": null },
+        { "id": "v167", "hangul": "여동생", "romaji": "yeodongsaeng", "spanish": "Hermana menor", "pos": "sustantivo", "polite": null },
+        { "id": "v168", "hangul": "할아버지", "romaji": "harabeoji", "spanish": "Abuelo", "pos": "sustantivo", "polite": null },
+        { "id": "v169", "hangul": "할머니", "romaji": "halmeoni", "spanish": "Abuela", "pos": "sustantivo", "polite": null },
+        { "id": "v170", "hangul": "형제", "romaji": "hyeongje", "spanish": "Hermanos", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b4_t3",
+      "title": "4.3 Relaciones y Género",
+      "words": [
+        { "id": "v171", "hangul": "남자", "romaji": "namja", "spanish": "Hombre / Chico", "pos": "sustantivo", "polite": null },
+        { "id": "v172", "hangul": "여자", "romaji": "yeoja", "spanish": "Mujer / Chica", "pos": "sustantivo", "polite": null },
+        { "id": "v173", "hangul": "남편", "romaji": "nampyeon", "spanish": "Esposo / Marido", "pos": "sustantivo", "polite": null },
+        { "id": "v174", "hangul": "아내", "romaji": "anae", "spanish": "Esposa / Mujer", "pos": "sustantivo", "polite": null },
+        { "id": "v175", "hangul": "남자친구", "romaji": "namjachingu", "spanish": "Novio", "pos": "sustantivo", "polite": null },
+        { "id": "v176", "hangul": "여자친구", "romaji": "yeojachingu", "spanish": "Novia", "pos": "sustantivo", "polite": null },
+        { "id": "v177", "hangul": "손님", "romaji": "sonnim", "spanish": "Cliente / Invitado", "pos": "sustantivo", "polite": null },
+        { "id": "v178", "hangul": "주인", "romaji": "juin", "spanish": "Dueño / Propietario", "pos": "sustantivo", "polite": null },
+        { "id": "v179", "hangul": "어른", "romaji": "eoreun", "spanish": "Adulto", "pos": "sustantivo", "polite": null },
+        { "id": "v180", "hangul": "부부", "romaji": "bubu", "spanish": "Pareja casada / Matrimonio", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b4_t4",
+      "title": "4.4 Profesiones Básicas I",
+      "words": [
+        { "id": "v181", "hangul": "직업", "romaji": "jigeop", "spanish": "Profesión / Ocupación", "pos": "sustantivo", "polite": null },
+        { "id": "v182", "hangul": "회사원", "romaji": "hoesawon", "spanish": "Empleado de oficina", "pos": "sustantivo", "polite": null },
+        { "id": "v183", "hangul": "의사", "romaji": "uisa", "spanish": "Médico / Doctor", "pos": "sustantivo", "polite": null },
+        { "id": "v184", "hangul": "간호사", "romaji": "ganhosa", "spanish": "Enfermero / Enfermera", "pos": "sustantivo", "polite": null },
+        { "id": "v185", "hangul": "경찰", "romaji": "gyeongchal", "spanish": "Policía", "pos": "sustantivo", "polite": null },
+        { "id": "v186", "hangul": "요리사", "romaji": "yorisa", "spanish": "Cocinero / Chef", "pos": "sustantivo", "polite": null },
+        { "id": "v187", "hangul": "가수", "romaji": "gasu", "spanish": "Cantante", "pos": "sustantivo", "polite": null },
+        { "id": "v188", "hangul": "배우", "romaji": "baeu", "spanish": "Actor / Actriz", "pos": "sustantivo", "polite": null },
+        { "id": "v189", "hangul": "운전기사", "romaji": "unjeongisa", "spanish": "Conductor / Chofer", "pos": "sustantivo", "polite": null },
+        { "id": "v190", "hangul": "주부", "romaji": "jubu", "spanish": "Ama/o de casa", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b4_t5",
+      "title": "4.5 Profesiones II y Pronombres",
+      "words": [
+        { "id": "v191", "hangul": "대학생", "romaji": "daehaksaeng", "spanish": "Estudiante universitario", "pos": "sustantivo", "polite": null },
+        { "id": "v192", "hangul": "공무원", "romaji": "gongmuwon", "spanish": "Funcionario público", "pos": "sustantivo", "polite": null },
+        { "id": "v193", "hangul": "점원", "romaji": "jeomwon", "spanish": "Dependiente / Empleado de tienda", "pos": "sustantivo", "polite": null },
+        { "id": "v194", "hangul": "그", "romaji": "geu", "spanish": "Él", "pos": "pronombre", "polite": null },
+        { "id": "v195", "hangul": "그녀", "romaji": "geunyeo", "spanish": "Ella", "pos": "pronombre", "polite": null },
+        { "id": "v196", "hangul": "그 사람", "romaji": "geu saram", "spanish": "Esa persona / Él / Ella", "pos": "pronombre", "polite": null },
+        { "id": "v197", "hangul": "저희", "romaji": "jeohui", "spanish": "Nosotros (humilde)", "pos": "pronombre", "polite": null },
+        { "id": "v198", "hangul": "여러분", "romaji": "yeoreobun", "spanish": "Todos ustedes", "pos": "pronombre", "polite": null },
+        { "id": "v199", "hangul": "누구", "romaji": "nugu", "spanish": "Quién", "pos": "pronombre", "polite": null },
+        { "id": "v200", "hangul": "혼자", "romaji": "honja", "spanish": "Solo / Por sí mismo", "pos": "adverbio", "polite": null }
+      ]
+    }
+  ]
+},
+{
+  "id": "t1_b5",
+  "title": "Bloque 5 · Comida, Bebidas y Restaurante",
+  "subtitle": "Platos típicos coreanos, ingredientes, bebidas, sabores y frases de restaurante",
+  "topics": [
+    {
+      "id": "t1_b5_t1",
+      "title": "5.1 Platos Coreanos Esenciales",
+      "words": [
+        { "id": "v201", "hangul": "음식", "romaji": "eumsik", "spanish": "Comida / Alimento", "pos": "sustantivo", "polite": null },
+        { "id": "v202", "hangul": "김치", "romaji": "gimchi", "spanish": "Kimchi (col fermentada)", "pos": "sustantivo", "polite": null },
+        { "id": "v203", "hangul": "비빔밥", "romaji": "bibimbap", "spanish": "Bibimbap (arroz mezclado)", "pos": "sustantivo", "polite": null },
+        { "id": "v204", "hangul": "불고기", "romaji": "bulgogi", "spanish": "Bulgogi (carne marinada)", "pos": "sustantivo", "polite": null },
+        { "id": "v205", "hangul": "김밥", "romaji": "gimbap", "spanish": "Gimbap (rollo de arroz y alga)", "pos": "sustantivo", "polite": null },
+        { "id": "v206", "hangul": "떡볶이", "romaji": "tteokbokki", "spanish": "Tteokbokki (pasteles de arroz picantes)", "pos": "sustantivo", "polite": null },
+        { "id": "v207", "hangul": "라면", "romaji": "ramyeon", "spanish": "Ramyeon (fideos instantáneos)", "pos": "sustantivo", "polite": null },
+        { "id": "v208", "hangul": "국", "romaji": "guk", "spanish": "Sopa / Caldo", "pos": "sustantivo", "polite": null },
+        { "id": "v209", "hangul": "찌개", "romaji": "jjigae", "spanish": "Estofado / Guiso coreano", "pos": "sustantivo", "polite": null },
+        { "id": "v210", "hangul": "반찬", "romaji": "banchan", "spanish": "Guarniciones / Acompañamientos", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b5_t2",
+      "title": "5.2 Ingredientes, Carnes y Frutas",
+      "words": [
+        { "id": "v211", "hangul": "고기", "romaji": "gogi", "spanish": "Carne", "pos": "sustantivo", "polite": null },
+        { "id": "v212", "hangul": "소고기", "romaji": "sogogi", "spanish": "Carne de ternera", "pos": "sustantivo", "polite": null },
+        { "id": "v213", "hangul": "돼지고기", "romaji": "dwaejigogi", "spanish": "Carne de cerdo", "pos": "sustantivo", "polite": null },
+        { "id": "v214", "hangul": "닭고기", "romaji": "dakgogi", "spanish": "Carne de pollo", "pos": "sustantivo", "polite": null },
+        { "id": "v215", "hangul": "생선", "romaji": "saengseon", "spanish": "Pescado", "pos": "sustantivo", "polite": null },
+        { "id": "v216", "hangul": "달걀", "romaji": "dalgyal", "spanish": "Huevo", "pos": "sustantivo", "polite": null },
+        { "id": "v217", "hangul": "야채", "romaji": "yachae", "spanish": "Verduras / Hortalizas", "pos": "sustantivo", "polite": null },
+        { "id": "v218", "hangul": "과일", "romaji": "gwail", "spanish": "Fruta", "pos": "sustantivo", "polite": null },
+        { "id": "v219", "hangul": "사과", "romaji": "sagwa", "spanish": "Manzana", "pos": "sustantivo", "polite": null },
+        { "id": "v220", "hangul": "딸기", "romaji": "ttalgi", "spanish": "Fresa", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b5_t3",
+      "title": "5.3 Bebidas y Postres",
+      "words": [
+        { "id": "v221", "hangul": "음료수", "romaji": "eumnyosu", "spanish": "Bebida / Refresco", "pos": "sustantivo", "polite": null },
+        { "id": "v222", "hangul": "커피", "romaji": "keopi", "spanish": "Café", "pos": "sustantivo", "polite": null },
+        { "id": "v223", "hangul": "차", "romaji": "cha", "spanish": "Té / Infusión", "pos": "sustantivo", "polite": null },
+        { "id": "v224", "hangul": "우유", "romaji": "uyu", "spanish": "Leche", "pos": "sustantivo", "polite": null },
+        { "id": "v225", "hangul": "주스", "romaji": "juseu", "spanish": "Zumo / Jugo", "pos": "sustantivo", "polite": null },
+        { "id": "v226", "hangul": "맥주", "romaji": "maekju", "spanish": "Cerveza", "pos": "sustantivo", "polite": null },
+        { "id": "v227", "hangul": "소주", "romaji": "soju", "spanish": "Soju (licor coreano)", "pos": "sustantivo", "polite": null },
+        { "id": "v228", "hangul": "아이스크림", "romaji": "aiseukeurim", "spanish": "Helado", "pos": "sustantivo", "polite": null },
+        { "id": "v229", "hangul": "과자", "romaji": "gwaja", "spanish": "Galletas / Aperitivo dulce", "pos": "sustantivo", "polite": null },
+        { "id": "v230", "hangul": "케이크", "romaji": "keikeu", "spanish": "Pastel / Tarta", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b5_t4",
+      "title": "5.4 Sabores (Adjetivos)",
+      "words": [
+        { "id": "v231", "hangul": "맛있다", "romaji": "masitda", "spanish": "Estar rico / delicioso", "pos": "adjetivo", "polite": "맛있어요" },
+        { "id": "v232", "hangul": "맛없다", "romaji": "madeopda", "spanish": "No estar rico / saber mal", "pos": "adjetivo", "polite": "맛없어요" },
+        { "id": "v233", "hangul": "맵다", "romaji": "maepda", "spanish": "Ser picante", "pos": "adjetivo", "polite": "매워요" },
+        { "id": "v234", "hangul": "달다", "romaji": "dalda", "spanish": "Ser dulce", "pos": "adjetivo", "polite": "달아요" },
+        { "id": "v235", "hangul": "짜다", "romaji": "jjada", "spanish": "Estar salado", "pos": "adjetivo", "polite": "짜요" },
+        { "id": "v236", "hangul": "쓰다", "romaji": "sseuda", "spanish": "Ser amargo", "pos": "adjetivo", "polite": "써요" },
+        { "id": "v237", "hangul": "시다", "romaji": "sida", "spanish": "Ser ácido / agrio", "pos": "adjetivo", "polite": "셔요" },
+        { "id": "v238", "hangul": "싱겁다", "romaji": "singgeopda", "spanish": "Estar soso / falto de sal", "pos": "adjetivo", "polite": "싱거워요" },
+        { "id": "v239", "hangul": "배고프다", "romaji": "baegopeuda", "spanish": "Tener hambre", "pos": "adjetivo", "polite": "배고파요" },
+        { "id": "v240", "hangul": "목마르다", "romaji": "mongmareuda", "spanish": "Tener sed", "pos": "adjetivo", "polite": "목말라요" }
+      ]
+    },
+    {
+      "id": "t1_b5_t5",
+      "title": "5.5 En el Restaurante y Utensilios",
+      "words": [
+        { "id": "v241", "hangul": "메뉴", "romaji": "menyu", "spanish": "Menú / Carta", "pos": "sustantivo", "polite": null },
+        { "id": "v242", "hangul": "숟가락", "romaji": "sutgarak", "spanish": "Cuchara", "pos": "sustantivo", "polite": null },
+        { "id": "v243", "hangul": "젓가락", "romaji": "jeotgarak", "spanish": "Palillos", "pos": "sustantivo", "polite": null },
+        { "id": "v244", "hangul": "컵", "romaji": "keop", "spanish": "Vaso / Taza", "pos": "sustantivo", "polite": null },
+        { "id": "v245", "hangul": "그릇", "romaji": "geureut", "spanish": "Cuenco / Plato hondo", "pos": "sustantivo", "polite": null },
+        { "id": "v246", "hangul": "접시", "romaji": "jeopsi", "spanish": "Plato llano", "pos": "sustantivo", "polite": null },
+        { "id": "v247", "hangul": "주문하다", "romaji": "jumunhada", "spanish": "Pedir / Ordenar (comida)", "pos": "verbo", "polite": "주문해요" },
+        { "id": "v248", "hangul": "요리하다", "romaji": "yorihada", "spanish": "Cocinar", "pos": "verbo", "polite": "요리해요" },
+        { "id": "v249", "hangul": "잘 먹겠습니다", "romaji": "jal meokgesseumnida", "spanish": "Buen provecho (antes de comer)", "pos": "expresión", "polite": null },
+        { "id": "v250", "hangul": "잘 먹었습니다", "romaji": "jal meogeosseumnida", "spanish": "Estaba delicioso (al terminar)", "pos": "expresión", "polite": null }
+      ]
+    }
+  ]
+},
+{
+  "id": "t1_b6",
+  "title": "Bloque 6 · Adjetivos Esenciales I",
+  "subtitle": "Cualidades físicas, tamaños, precios, estados y comparaciones básicas",
+  "topics": [
+    {
+      "id": "t1_b6_t1",
+      "title": "6.1 Tamaño, Cantidad y Dimensiones",
+      "words": [
+        { "id": "v251", "hangul": "크다", "romaji": "keuda", "spanish": "Ser grande", "pos": "adjetivo", "polite": "커요" },
+        { "id": "v252", "hangul": "작다", "romaji": "jakda", "spanish": "Ser pequeño", "pos": "adjetivo", "polite": "작아요" },
+        { "id": "v253", "hangul": "많다", "romaji": "manta", "spanish": "Haber mucho / Ser numeroso", "pos": "adjetivo", "polite": "많아요" },
+        { "id": "v254", "hangul": "적다", "romaji": "jeokda", "spanish": "Haber poco / Ser escaso", "pos": "adjetivo", "polite": "적어요" },
+        { "id": "v255", "hangul": "길다", "romaji": "gilda", "spanish": "Ser largo", "pos": "adjetivo", "polite": "길어요" },
+        { "id": "v256", "hangul": "짧다", "romaji": "jjalda", "spanish": "Ser corto", "pos": "adjetivo", "polite": "짧아요" },
+        { "id": "v257", "hangul": "높다", "romaji": "nopda", "spanish": "Ser alto", "pos": "adjetivo", "polite": "높아요" },
+        { "id": "v258", "hangul": "낮다", "romaji": "natda", "spanish": "Ser bajo", "pos": "adjetivo", "polite": "낮아요" },
+        { "id": "v259", "hangul": "넓다", "romaji": "neolda", "spanish": "Ser ancho / espacioso", "pos": "adjetivo", "polite": "넓어요" },
+        { "id": "v260", "hangul": "좁다", "romaji": "jopda", "spanish": "Ser estrecho / pequeño (espacio)", "pos": "adjetivo", "polite": "좁아요" }
+      ]
+    },
+    {
+      "id": "t1_b6_t2",
+      "title": "6.2 Valoración y Apariencia",
+      "words": [
+        { "id": "v261", "hangul": "좋다", "romaji": "jota", "spanish": "Ser bueno / gustar", "pos": "adjetivo", "polite": "좋아요" },
+        { "id": "v262", "hangul": "나쁘다", "romaji": "nappeuda", "spanish": "Ser malo", "pos": "adjetivo", "polite": "나빠요" },
+        { "id": "v263", "hangul": "예쁘다", "romaji": "yeppeuda", "spanish": "Ser bonito / lindo", "pos": "adjetivo", "polite": "예뻐요" },
+        { "id": "v264", "hangul": "멋있다", "romaji": "meositda", "spanish": "Ser genial / atractivo / elegante", "pos": "adjetivo", "polite": "멋있어요" },
+        { "id": "v265", "hangul": "귀엽다", "romaji": "gwiyeopda", "spanish": "Ser mono / tierno", "pos": "adjetivo", "polite": "귀여워요" },
+        { "id": "v266", "hangul": "깨끗하다", "romaji": "kkaekkeuthada", "spanish": "Estar limpio", "pos": "adjetivo", "polite": "깨끗해요" },
+        { "id": "v267", "hangul": "더럽다", "romaji": "deoreopda", "spanish": "Estar sucio", "pos": "adjetivo", "polite": "더러워요" },
+        { "id": "v268", "hangul": "유명하다", "romaji": "yumyeonghada", "spanish": "Ser famoso", "pos": "adjetivo", "polite": "유명해요" },
+        { "id": "v269", "hangul": "친절하다", "romaji": "chinjeolhada", "spanish": "Ser amable", "pos": "adjetivo", "polite": "친절해요" },
+        { "id": "v270", "hangul": "똑똑하다", "romaji": "ttokttokhada", "spanish": "Ser inteligente / listo", "pos": "adjetivo", "polite": "똑똑해요" }
+      ]
+    },
+    {
+      "id": "t1_b6_t3",
+      "title": "6.3 Precio, Edad y Antigüedad",
+      "words": [
+        { "id": "v271", "hangul": "비싸다", "romaji": "bissada", "spanish": "Ser caro", "pos": "adjetivo", "polite": "비싸요" },
+        { "id": "v272", "hangul": "싸다", "romaji": "ssada", "spanish": "Ser barato", "pos": "adjetivo", "polite": "싸요" },
+        { "id": "v273", "hangul": "새롭다", "romaji": "saeropda", "spanish": "Ser nuevo", "pos": "adjetivo", "polite": "새로워요" },
+        { "id": "v274", "hangul": "오래되다", "romaji": "oraedoeda", "spanish": "Ser antiguo / viejo (cosas)", "pos": "adjetivo", "polite": "오래돼요" },
+        { "id": "v275", "hangul": "젊다", "romaji": "jeomda", "spanish": "Ser joven", "pos": "adjetivo", "polite": "젊어요" },
+        { "id": "v276", "hangul": "늙다", "romaji": "neukda", "spanish": "Ser viejo / anciano (personas)", "pos": "verbo", "polite": "늙어요" },
+        { "id": "v277", "hangul": "어리다", "romaji": "eorida", "spanish": "Ser pequeño / menor (edad)", "pos": "adjetivo", "polite": "어려요" },
+        { "id": "v278", "hangul": "같다", "romaji": "gatda", "spanish": "Ser igual / parecido", "pos": "adjetivo", "polite": "같아요" },
+        { "id": "v279", "hangul": "다르다", "romaji": "dareuda", "spanish": "Ser diferente / distinto", "pos": "adjetivo", "polite": "달라요" },
+        { "id": "v280", "hangul": "비슷하다", "romaji": "biseuthada", "spanish": "Ser similar", "pos": "adjetivo", "polite": "비슷해요" }
+      ]
+    },
+    {
+      "id": "t1_b6_t4",
+      "title": "6.4 Temperatura y Sensaciones Físicas",
+      "words": [
+        { "id": "v281", "hangul": "뜨겁다", "romaji": "tteugeopda", "spanish": "Estar caliente (al tacto/comida)", "pos": "adjetivo", "polite": "뜨거워요" },
+        { "id": "v282", "hangul": "차갑다", "romaji": "chagapda", "spanish": "Estar frío (al tacto/bebida)", "pos": "adjetivo", "polite": "차가워요" },
+        { "id": "v283", "hangul": "따뜻하다", "romaji": "ttatteuthada", "spanish": "Ser cálido / templado", "pos": "adjetivo", "polite": "따뜻해요" },
+        { "id": "v284", "hangul": "시원하다", "romaji": "siwonhada", "spanish": "Ser fresco / refrescante", "pos": "adjetivo", "polite": "시원해요" },
+        { "id": "v285", "hangul": "무겁다", "romaji": "mugeopda", "spanish": "Ser pesado", "pos": "adjetivo", "polite": "무거워요" },
+        { "id": "v286", "hangul": "가볍다", "romaji": "gabyeopda", "spanish": "Ser ligero / liviano", "pos": "adjetivo", "polite": "가벼워요" },
+        { "id": "v287", "hangul": "밝다", "romaji": "bakda", "spanish": "Estar claro / luminoso", "pos": "adjetivo", "polite": "밝아요" },
+        { "id": "v288", "hangul": "어둡다", "romaji": "eodupda", "spanish": "Estar oscuro", "pos": "adjetivo", "polite": "어두워요" },
+        { "id": "v289", "hangul": "단단하다", "romaji": "dandanhada", "spanish": "Ser duro / firme", "pos": "adjetivo", "polite": "단단해요" },
+        { "id": "v290", "hangul": "부드럽다", "romaji": "budeureopda", "spanish": "Ser suave / blando", "pos": "adjetivo", "polite": "부드러워요" }
+      ]
+    },
+    {
+      "id": "t1_b6_t5",
+      "title": "6.5 Velocidad, Distancia y Utilidad",
+      "words": [
+        { "id": "v291", "hangul": "빠르다", "romaji": "ppareuda", "spanish": "Ser rápido", "pos": "adjetivo", "polite": "빨라요" },
+        { "id": "v292", "hangul": "느리다", "romaji": "neurida", "spanish": "Ser lento", "pos": "adjetivo", "polite": "느려요" },
+        { "id": "v293", "hangul": "가깝다", "romaji": "gakkapda", "spanish": "Estar cerca", "pos": "adjetivo", "polite": "가까워요" },
+        { "id": "v294", "hangul": "멀다", "romaji": "meolda", "spanish": "Estar lejos", "pos": "adjetivo", "polite": "멀어요" },
+        { "id": "v295", "hangul": "편하다", "romaji": "pyeonhada", "spanish": "Ser cómodo", "pos": "adjetivo", "polite": "편해요" },
+        { "id": "v296", "hangul": "불편하다", "romaji": "bulpyeonhada", "spanish": "Ser incómodo", "pos": "adjetivo", "polite": "불편해요" },
+        { "id": "v297", "hangul": "필요하다", "romaji": "piryohada", "spanish": "Ser necesario", "pos": "adjetivo", "polite": "필요해요" },
+        { "id": "v298", "hangul": "중요하다", "romaji": "jungyohada", "spanish": "Ser importante", "pos": "adjetivo", "polite": "중요해요" },
+        { "id": "v299", "hangul": "조용하다", "romaji": "joyonghada", "spanish": "Ser silencioso / tranquilo", "pos": "adjetivo", "polite": "조용해요" },
+        { "id": "v300", "hangul": "시끄럽다", "romaji": "sikkeureopda", "spanish": "Ser ruidoso", "pos": "adjetivo", "polite": "시끄러워요" }
+      ]
+    }
+  ]
+},
+{
+  "id": "t1_b7",
+  "title": "Bloque 7 · Verbos de Acción Cotidiana II",
+  "subtitle": "Acciones diarias de compra, comunicación, estudio, interacción y rutina",
+  "topics": [
+    {
+      "id": "t1_b7_t1",
+      "title": "7.1 Compras, Transacciones e Intercambio",
+      "words": [
+        { "id": "v301", "hangul": "사다", "romaji": "sada", "spanish": "Comprar", "pos": "verbo", "polite": "사요" },
+        { "id": "v302", "hangul": "팔다", "romaji": "palda", "spanish": "Vender", "pos": "verbo", "polite": "팔아요" },
+        { "id": "v303", "hangul": "주다", "romaji": "juda", "spanish": "Dar", "pos": "verbo", "polite": "줘요" },
+        { "id": "v304", "hangul": "받다", "romaji": "batda", "spanish": "Recibir", "pos": "verbo", "polite": "받아요" },
+        { "id": "v305", "hangul": "보내다", "romaji": "bonaeda", "spanish": "Enviar / Mandar", "pos": "verbo", "polite": "보내요" },
+        { "id": "v306", "hangul": "바꾸다", "romaji": "bakkuda", "spanish": "Cambiar / Intercambiar", "pos": "verbo", "polite": "바꿔요" },
+        { "id": "v307", "hangul": "빌리다", "romaji": "billida", "spanish": "Pedir prestado / Alquilar", "pos": "verbo", "polite": "빌려요" },
+        { "id": "v308", "hangul": "찾다", "romaji": "chatda", "spanish": "Buscar / Encontrar", "pos": "verbo", "polite": "찾아요" },
+        { "id": "v309", "hangul": "고르다", "romaji": "goreuda", "spanish": "Elegir / Escoger", "pos": "verbo", "polite": "골라요" },
+        { "id": "v310", "hangul": "계산하다", "romaji": "gyesanhada", "spanish": "Pagar / Calcular la cuenta", "pos": "verbo", "polite": "계산해요" }
+      ]
+    },
+    {
+      "id": "t1_b7_t2",
+      "title": "7.2 Comunicación, Lectura y Aprendizaje",
+      "words": [
+        { "id": "v311", "hangul": "읽다", "romaji": "ikda", "spanish": "Leer", "pos": "verbo", "polite": "읽어요" },
+        { "id": "v312", "hangul": "쓰다", "romaji": "sseuda", "spanish": "Escribir / Usar", "pos": "verbo", "polite": "써요" },
+        { "id": "v313", "hangul": "듣다", "romaji": "deutda", "spanish": "Escuchar / Oír", "pos": "verbo", "polite": "들어요" },
+        { "id": "v314", "hangul": "말하다", "romaji": "malhada", "spanish": "Hablar / Decir", "pos": "verbo", "polite": "말해요" },
+        { "id": "v315", "hangul": "이야기하다", "romaji": "iyagihada", "spanish": "Conversar / Charlar", "pos": "verbo", "polite": "이야기해요" },
+        { "id": "v316", "hangul": "질문하다", "romaji": "jilmunhada", "spanish": "Preguntar", "pos": "verbo", "polite": "질문해요" },
+        { "id": "v317", "hangul": "대답하다", "romaji": "daedaphada", "spanish": "Responder / Contestar", "pos": "verbo", "polite": "대답해요" },
+        { "id": "v318", "hangul": "배우다", "romaji": "baeuda", "spanish": "Aprender", "pos": "verbo", "polite": "배워요" },
+        { "id": "v319", "hangul": "가르치다", "romaji": "gareuchida", "spanish": "Enseñar", "pos": "verbo", "polite": "가르쳐요" },
+        { "id": "v320", "hangul": "알다", "romaji": "alda", "spanish": "Saber / Conocer", "pos": "verbo", "polite": "알아요" }
+      ]
+    },
+    {
+      "id": "t1_b7_t3",
+      "title": "7.3 Comprensión, Teléfono y Trabajo",
+      "words": [
+        { "id": "v321", "hangul": "모르다", "romaji": "moreuda", "spanish": "No saber / Desconocer", "pos": "verbo", "polite": "몰라요" },
+        { "id": "v322", "hangul": "이해하다", "romaji": "ihaehada", "spanish": "Entender / Comprender", "pos": "verbo", "polite": "이해해요" },
+        { "id": "v323", "hangul": "기억하다", "romaji": "gieokada", "spanish": "Recordar", "pos": "verbo", "polite": "기억해요" },
+        { "id": "v324", "hangul": "잊어버리다", "romaji": "ijeobeorida", "spanish": "Olvidar", "pos": "verbo", "polite": "잊어버려요" },
+        { "id": "v325", "hangul": "전화하다", "romaji": "jeonhwahada", "spanish": "Llamar por teléfono", "pos": "verbo", "polite": "전화해요" },
+        { "id": "v326", "hangul": "문자하다", "romaji": "munjahada", "spanish": "Enviar un mensaje", "pos": "verbo", "polite": "문자해요" },
+        { "id": "v327", "hangul": "일하다", "romaji": "ilhada", "spanish": "Trabajar", "pos": "verbo", "polite": "일해요" },
+        { "id": "v328", "hangul": "쉬다", "romaji": "swida", "spanish": "Descansar", "pos": "verbo", "polite": "쉬어요" },
+        { "id": "v329", "hangul": "숙제하다", "romaji": "sukjehada", "spanish": "Hacer los deberes / tarea", "pos": "verbo", "polite": "숙제해요" },
+        { "id": "v330", "hangul": "연습하다", "romaji": "yeonseupada", "spanish": "Practicar", "pos": "verbo", "polite": "연습해요" }
+      ]
+    },
+    {
+      "id": "t1_b7_t4",
+      "title": "7.4 Vida Social y Preferencias",
+      "words": [
+        { "id": "v331", "hangul": "만나다", "romaji": "mannada", "spanish": "Encontrarse / Quedar", "pos": "verbo", "polite": "만나요" },
+        { "id": "v332", "hangul": "헤어지다", "romaji": "heeojida", "spanish": "Despedirse / Separarse", "pos": "verbo", "polite": "헤어져요" },
+        { "id": "v333", "hangul": "약속하다", "romaji": "yaksokada", "spanish": "Prometer / Hacer planes", "pos": "verbo", "polite": "약속해요" },
+        { "id": "v334", "hangul": "기다리다", "romaji": "gidarida", "spanish": "Esperar", "pos": "verbo", "polite": "기다려요" },
+        { "id": "v335", "hangul": "도와주다", "romaji": "dowajuda", "spanish": "Ayudar", "pos": "verbo", "polite": "도와줘요" },
+        { "id": "v336", "hangul": "좋아하다", "romaji": "joahada", "spanish": "Gustar (algo o alguien)", "pos": "verbo", "polite": "좋아해요" },
+        { "id": "v337", "hangul": "싫어하다", "romaji": "sireohada", "spanish": "No gustar / Detestar", "pos": "verbo", "polite": "싫어해요" },
+        { "id": "v338", "hangul": "사랑하다", "romaji": "saranghada", "spanish": "Amar / Querer", "pos": "verbo", "polite": "사랑해요" },
+        { "id": "v339", "hangul": "놀다", "romaji": "nolda", "spanish": "Jugar / Pasar el rato", "pos": "verbo", "polite": "놀아요" },
+        { "id": "v340", "hangul": "찍다", "romaji": "jjikda", "spanish": "Sacar (fotos) / Grabar", "pos": "verbo", "polite": "찍어요" }
+      ]
+    },
+    {
+      "id": "t1_b7_t5",
+      "title": "7.5 Higiene, Tareas del Hogar y Creación",
+      "words": [
+        { "id": "v341", "hangul": "씻다", "romaji": "ssitda", "spanish": "Lavar / Lavarse", "pos": "verbo", "polite": "씻어요" },
+        { "id": "v342", "hangul": "세수하다", "romaji": "sesuhada", "spanish": "Lavarse la cara", "pos": "verbo", "polite": "세수해요" },
+        { "id": "v343", "hangul": "닦다", "romaji": "dakda", "spanish": "Limpiar / Cepillar (dientes)", "pos": "verbo", "polite": "닦아요" },
+        { "id": "v344", "hangul": "목욕하다", "romaji": "mogyokada", "spanish": "Bañarse / Darse un baño", "pos": "verbo", "polite": "목욕해요" },
+        { "id": "v345", "hangul": "청소하다", "romaji": "cheongsohada", "spanish": "Limpiar (la casa)", "pos": "verbo", "polite": "청소해요" },
+        { "id": "v346", "hangul": "빨래하다", "romaji": "ppallaehada", "spanish": "Lavar la ropa / Hacer la colada", "pos": "verbo", "polite": "빨래해요" },
+        { "id": "v347", "hangul": "설거지하다", "romaji": "seolgeojihada", "spanish": "Fregar los platos", "pos": "verbo", "polite": "설거지해요" },
+        { "id": "v348", "hangul": "만들다", "romaji": "mandeulda", "spanish": "Hacer / Fabricar / Preparar", "pos": "verbo", "polite": "만들어요" },
+        { "id": "v349", "hangul": "그리다", "romaji": "geurida", "spanish": "Dibujar / Pintar", "pos": "verbo", "polite": "그려요" },
+        { "id": "v350", "hangul": "노래하다", "romaji": "noraehada", "spanish": "Cantar", "pos": "verbo", "polite": "노래해요" }
+      ]
+    }
+  ]
+},
+{
+  "id": "t1_b8",
+  "title": "Bloque 8 · Ciudad, Transporte y Ubicación",
+  "subtitle": "Lugares urbanos, medios de transporte, direcciones y referencias espaciales",
+  "topics": [
+    {
+      "id": "t1_b8_t1",
+      "title": "8.1 Lugares de la Ciudad I",
+      "words": [
+        { "id": "v351", "hangul": "도시", "romaji": "dosi", "spanish": "Ciudad", "pos": "sustantivo", "polite": null },
+        { "id": "v352", "hangul": "동네", "romaji": "dongne", "spanish": "Barrio / Vecindario", "pos": "sustantivo", "polite": null },
+        { "id": "v353", "hangul": "길", "romaji": "gil", "spanish": "Calle / Camino", "pos": "sustantivo", "polite": null },
+        { "id": "v354", "hangul": "거리", "romaji": "geori", "spanish": "Avenida / Calle / Distancia", "pos": "sustantivo", "polite": null },
+        { "id": "v355", "hangul": "시장", "romaji": "sijang", "spanish": "Mercado", "pos": "sustantivo", "polite": null },
+        { "id": "v356", "hangul": "마트", "romaji": "mateu", "spanish": "Supermercado", "pos": "sustantivo", "polite": null },
+        { "id": "v357", "hangul": "백화점", "romaji": "baekhwajeom", "spanish": "Grandes almacenes / Centro comercial", "pos": "sustantivo", "polite": null },
+        { "id": "v358", "hangul": "편의점", "romaji": "pyeonuijeom", "spanish": "Tienda de conveniencia (24h)", "pos": "sustantivo", "polite": null },
+        { "id": "v359", "hangul": "서점", "romaji": "seojeom", "spanish": "Librería", "pos": "sustantivo", "polite": null },
+        { "id": "v360", "hangul": "가게", "romaji": "gage", "spanish": "Tienda / Comercio", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b8_t2",
+      "title": "8.2 Lugares de la Ciudad II",
+      "words": [
+        { "id": "v361", "hangul": "우체국", "romaji": "ucheguk", "spanish": "Oficina de correos", "pos": "sustantivo", "polite": null },
+        { "id": "v362", "hangul": "약국", "romaji": "yakguk", "spanish": "Farmacia", "pos": "sustantivo", "polite": null },
+        { "id": "v363", "hangul": "도서관", "romaji": "doseogwan", "spanish": "Biblioteca", "pos": "sustantivo", "polite": null },
+        { "id": "v364", "hangul": "공원", "romaji": "gongwon", "spanish": "Parque", "pos": "sustantivo", "polite": null },
+        { "id": "v365", "hangul": "영화관", "romaji": "yeonghwagwan", "spanish": "Cine", "pos": "sustantivo", "polite": null },
+        { "id": "v366", "hangul": "미술관", "romaji": "misulgwan", "spanish": "Museo de arte", "pos": "sustantivo", "polite": null },
+        { "id": "v367", "hangul": "박물관", "romaji": "bangmulgwan", "spanish": "Museo", "pos": "sustantivo", "polite": null },
+        { "id": "v368", "hangul": "호텔", "romaji": "hotel", "spanish": "Hotel", "pos": "sustantivo", "polite": null },
+        { "id": "v369", "hangul": "미용실", "romaji": "miyongsil", "spanish": "Peluquería / Salón de belleza", "pos": "sustantivo", "polite": null },
+        { "id": "v370", "hangul": "경찰서", "romaji": "gyeongchalseo", "spanish": "Comisaría de policía", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b8_t3",
+      "title": "8.3 Medios de Transporte y Estaciones",
+      "words": [
+        { "id": "v371", "hangul": "버스", "romaji": "beoseu", "spanish": "Autobús", "pos": "sustantivo", "polite": null },
+        { "id": "v372", "hangul": "지하철", "romaji": "jihacheol", "spanish": "Metro", "pos": "sustantivo", "polite": null },
+        { "id": "v373", "hangul": "택시", "romaji": "taeksi", "spanish": "Taxi", "pos": "sustantivo", "polite": null },
+        { "id": "v374", "hangul": "기차", "romaji": "gicha", "spanish": "Tren", "pos": "sustantivo", "polite": null },
+        { "id": "v375", "hangul": "비행기", "romaji": "bihaenggi", "spanish": "Avión", "pos": "sustantivo", "polite": null },
+        { "id": "v376", "hangul": "자전거", "romaji": "jajeongeo", "spanish": "Bicicleta", "pos": "sustantivo", "polite": null },
+        { "id": "v377", "hangul": "자동차", "romaji": "jadongcha", "spanish": "Coche / Automóvil", "pos": "sustantivo", "polite": null },
+        { "id": "v378", "hangul": "배", "romaji": "bae", "spanish": "Barco", "pos": "sustantivo", "polite": null },
+        { "id": "v379", "hangul": "역", "romaji": "yeok", "spanish": "Estación (metro/tren)", "pos": "sustantivo", "polite": null },
+        { "id": "v380", "hangul": "공항", "romaji": "gonghang", "spanish": "Aeropuerto", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b8_t4",
+      "title": "8.4 Ubicación y Posición Espacial",
+      "words": [
+        { "id": "v381", "hangul": "위", "romaji": "wi", "spanish": "Arriba / Encima", "pos": "sustantivo", "polite": null },
+        { "id": "v382", "hangul": "아래", "romaji": "arae", "spanish": "Abajo / Debajo", "pos": "sustantivo", "polite": null },
+        { "id": "v383", "hangul": "밑", "romaji": "mit", "spanish": "Debajo / Parte inferior", "pos": "sustantivo", "polite": null },
+        { "id": "v384", "hangul": "앞", "romaji": "ap", "spanish": "Delante / Enfrente", "pos": "sustantivo", "polite": null },
+        { "id": "v385", "hangul": "뒤", "romaji": "dwi", "spanish": "Detrás / Atrás", "pos": "sustantivo", "polite": null },
+        { "id": "v386", "hangul": "옆", "romaji": "yeop", "spanish": "Al lado / Junto a", "pos": "sustantivo", "polite": null },
+        { "id": "v387", "hangul": "안", "romaji": "an", "spanish": "Dentro / Interior", "pos": "sustantivo", "polite": null },
+        { "id": "v388", "hangul": "밖", "romaji": "bak", "spanish": "Fuera / Exterior", "pos": "sustantivo", "polite": null },
+        { "id": "v389", "hangul": "사이", "romaji": "sai", "spanish": "Entre / En medio de", "pos": "sustantivo", "polite": null },
+        { "id": "v390", "hangul": "가운데", "romaji": "gaunde", "spanish": "Centro / En el medio", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b8_t5",
+      "title": "8.5 Direcciones y Desplazamiento",
+      "words": [
+        { "id": "v391", "hangul": "오른쪽", "romaji": "oreunjjok", "spanish": "Derecha / Lado derecho", "pos": "sustantivo", "polite": null },
+        { "id": "v392", "hangul": "왼쪽", "romaji": "oenjjok", "spanish": "Izquierda / Lado izquierdo", "pos": "sustantivo", "polite": null },
+        { "id": "v393", "hangul": "건너편", "romaji": "geonneopyeon", "spanish": "Enfrente / Al otro lado", "pos": "sustantivo", "polite": null },
+        { "id": "v394", "hangul": "근처", "romaji": "geuncheo", "spanish": "Cerca / Alrededores", "pos": "sustantivo", "polite": null },
+        { "id": "v395", "hangul": "정류장", "romaji": "jeongnyujang", "spanish": "Parada (de autobús)", "pos": "sustantivo", "polite": null },
+        { "id": "v396", "hangul": "표", "romaji": "pyo", "spanish": "Billete / Entrada / Ticket", "pos": "sustantivo", "polite": null },
+        { "id": "v397", "hangul": "지도", "romaji": "jido", "spanish": "Mapa", "pos": "sustantivo", "polite": null },
+        { "id": "v398", "hangul": "타다", "romaji": "tada", "spanish": "Subir / Tomar (transporte)", "pos": "verbo", "polite": "타요" },
+        { "id": "v399", "hangul": "내리다", "romaji": "naerida", "spanish": "Bajar (del transporte)", "pos": "verbo", "polite": "내려요" },
+        { "id": "v400", "hangul": "건너다", "romaji": "geonneoda", "spanish": "Cruzar (la calle)", "pos": "verbo", "polite": "건너요" }
+      ]
+    }
+  ]
+},
+{
+  "id": "t1_b9",
+  "title": "Bloque 9 · La Casa, Muebles y Electrodomésticos",
+  "subtitle": "Estancias del hogar, mobiliario, aparatos electrónicos y objetos cotidianos",
+  "topics": [
+    {
+      "id": "t1_b9_t1",
+      "title": "9.1 Partes y Habitaciones de la Casa",
+      "words": [
+        { "id": "v401", "hangul": "방", "romaji": "bang", "spanish": "Habitación / Cuarto", "pos": "sustantivo", "polite": null },
+        { "id": "v402", "hangul": "거실", "romaji": "geosil", "spanish": "Salón / Sala de estar", "pos": "sustantivo", "polite": null },
+        { "id": "v403", "hangul": "부엌", "romaji": "bueok", "spanish": "Cocina", "pos": "sustantivo", "polite": null },
+        { "id": "v404", "hangul": "침실", "romaji": "chimsil", "spanish": "Dormitorio", "pos": "sustantivo", "polite": null },
+        { "id": "v405", "hangul": "현관", "romaji": "hyeongwan", "spanish": "Entrada / Recibidor", "pos": "sustantivo", "polite": null },
+        { "id": "v406", "hangul": "문", "romaji": "mun", "spanish": "Puerta", "pos": "sustantivo", "polite": null },
+        { "id": "v407", "hangul": "창문", "romaji": "changmun", "spanish": "Ventana", "pos": "sustantivo", "polite": null },
+        { "id": "v408", "hangul": "벽", "romaji": "byeok", "spanish": "Pared / Muro", "pos": "sustantivo", "polite": null },
+        { "id": "v409", "hangul": "바닥", "romaji": "badak", "spanish": "Suelo / Piso", "pos": "sustantivo", "polite": null },
+        { "id": "v410", "hangul": "층", "romaji": "cheung", "spanish": "Piso / Planta (edificio)", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b9_t2",
+      "title": "9.2 Muebles y Descanso",
+      "words": [
+        { "id": "v411", "hangul": "가구", "romaji": "gagu", "spanish": "Muebles / Mobiliario", "pos": "sustantivo", "polite": null },
+        { "id": "v412", "hangul": "침대", "romaji": "chimdae", "spanish": "Cama", "pos": "sustantivo", "polite": null },
+        { "id": "v413", "hangul": "의자", "romaji": "uija", "spanish": "Silla", "pos": "sustantivo", "polite": null },
+        { "id": "v414", "hangul": "책상", "romaji": "chaeksang", "spanish": "Escritorio / Mesa de estudio", "pos": "sustantivo", "polite": null },
+        { "id": "v415", "hangul": "식탁", "romaji": "siktak", "spanish": "Mesa de comedor", "pos": "sustantivo", "polite": null },
+        { "id": "v416", "hangul": "소파", "romaji": "sopa", "spanish": "Sofá", "pos": "sustantivo", "polite": null },
+        { "id": "v417", "hangul": "옷장", "romaji": "otjang", "spanish": "Armario / Ropero", "pos": "sustantivo", "polite": null },
+        { "id": "v418", "hangul": "책장", "romaji": "chaekjang", "spanish": "Estantería / Librería", "pos": "sustantivo", "polite": null },
+        { "id": "v419", "hangul": "이불", "romaji": "ibul", "spanish": "Edredón / Manta", "pos": "sustantivo", "polite": null },
+        { "id": "v420", "hangul": "베개", "romaji": "begae", "spanish": "Almohada", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b9_t3",
+      "title": "9.3 Electrodomésticos y Tecnología",
+      "words": [
+        { "id": "v421", "hangul": "텔레비전", "romaji": "tellebijeon", "spanish": "Televisión", "pos": "sustantivo", "polite": null },
+        { "id": "v422", "hangul": "냉장고", "romaji": "naengjanggo", "spanish": "Nevera / Refrigerador", "pos": "sustantivo", "polite": null },
+        { "id": "v423", "hangul": "세탁기", "romaji": "setakgi", "spanish": "Lavadora", "pos": "sustantivo", "polite": null },
+        { "id": "v424", "hangul": "에어컨", "romaji": "eeokeon", "spanish": "Aire acondicionado", "pos": "sustantivo", "polite": null },
+        { "id": "v425", "hangul": "선풍기", "romaji": "seonpunggi", "spanish": "Ventilador", "pos": "sustantivo", "polite": null },
+        { "id": "v426", "hangul": "청소기", "romaji": "cheongsogi", "spanish": "Aspiradora", "pos": "sustantivo", "polite": null },
+        { "id": "v427", "hangul": "전자레인지", "romaji": "jeonjareinji", "spanish": "Microondas", "pos": "sustantivo", "polite": null },
+        { "id": "v428", "hangul": "컴퓨터", "romaji": "keompyuteo", "spanish": "Ordenador / Computadora", "pos": "sustantivo", "polite": null },
+        { "id": "v429", "hangul": "노트북", "romaji": "noteubuk", "spanish": "Ordenador portátil / Laptop", "pos": "sustantivo", "polite": null },
+        { "id": "v430", "hangul": "카메라", "romaji": "kamera", "spanish": "Cámara de fotos", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b9_t4",
+      "title": "9.4 Artículos de Baño y Aseo",
+      "words": [
+        { "id": "v431", "hangul": "거울", "romaji": "geoul", "spanish": "Espejo", "pos": "sustantivo", "polite": null },
+        { "id": "v432", "hangul": "수건", "romaji": "sugeon", "spanish": "Toalla", "pos": "sustantivo", "polite": null },
+        { "id": "v433", "hangul": "비누", "romaji": "binu", "spanish": "Jabón", "pos": "sustantivo", "polite": null },
+        { "id": "v434", "hangul": "샴푸", "romaji": "syampu", "spanish": "Champú", "pos": "sustantivo", "polite": null },
+        { "id": "v435", "hangul": "칫솔", "romaji": "chitsol", "spanish": "Cepillo de dientes", "pos": "sustantivo", "polite": null },
+        { "id": "v436", "hangul": "치약", "romaji": "chiyak", "spanish": "Pasta de dientes", "pos": "sustantivo", "polite": null },
+        { "id": "v437", "hangul": "휴지", "romaji": "hyuji", "spanish": "Papel higiénico / Pañuelo", "pos": "sustantivo", "polite": null },
+        { "id": "v438", "hangul": "화장품", "romaji": "hwajangpum", "spanish": "Cosméticos", "pos": "sustantivo", "polite": null },
+        { "id": "v439", "hangul": "빗", "romaji": "bit", "spanish": "Peine", "pos": "sustantivo", "polite": null },
+        { "id": "v440", "hangul": "쓰레기통", "romaji": "sseuregitong", "spanish": "Papelera / Cubo de basura", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b9_t5",
+      "title": "9.5 Objetos Cotidianos y Papelería",
+      "words": [
+        { "id": "v441", "hangul": "열쇠", "romaji": "yeolsoe", "spanish": "Llave", "pos": "sustantivo", "polite": null },
+        { "id": "v442", "hangul": "우산", "romaji": "usan", "spanish": "Paraguas", "pos": "sustantivo", "polite": null },
+        { "id": "v443", "hangul": "시계", "romaji": "sigye", "spanish": "Reloj", "pos": "sustantivo", "polite": null },
+        { "id": "v444", "hangul": "달력", "romaji": "dallyeok", "spanish": "Calendario", "pos": "sustantivo", "polite": null },
+        { "id": "v445", "hangul": "사진", "romaji": "sajin", "spanish": "Fotografía / Foto", "pos": "sustantivo", "polite": null },
+        { "id": "v446", "hangul": "공책", "romaji": "gongchaek", "spanish": "Cuaderno", "pos": "sustantivo", "polite": null },
+        { "id": "v447", "hangul": "연필", "romaji": "yeonpil", "spanish": "Lápiz", "pos": "sustantivo", "polite": null },
+        { "id": "v448", "hangul": "볼펜", "romaji": "bolpen", "spanish": "Bolígrafo", "pos": "sustantivo", "polite": null },
+        { "id": "v449", "hangul": "지우개", "romaji": "jiugae", "spanish": "Goma de borrar", "pos": "sustantivo", "polite": null },
+        { "id": "v450", "hangul": "종이", "romaji": "jongi", "spanish": "Papel", "pos": "sustantivo", "polite": null }
+      ]
+    }
+  ]
+},
+{
+  "id": "t1_b10",
+  "title": "Bloque 10 · Ropa, Colores y Accesorios",
+  "subtitle": "Prendas de vestir, calzado, complementos, colores básicos y verbos de vestimenta",
+  "topics": [
+    {
+      "id": "t1_b10_t1",
+      "title": "10.1 Prendas de Vestir I",
+      "words": [
+        { "id": "v451", "hangul": "옷", "romaji": "ot", "spanish": "Ropa / Prenda", "pos": "sustantivo", "polite": null },
+        { "id": "v452", "hangul": "티셔츠", "romaji": "tisyeocheu", "spanish": "Camiseta", "pos": "sustantivo", "polite": null },
+        { "id": "v453", "hangul": "셔츠", "romaji": "syeocheu", "spanish": "Camisa", "pos": "sustantivo", "polite": null },
+        { "id": "v454", "hangul": "바지", "romaji": "baji", "spanish": "Pantalones", "pos": "sustantivo", "polite": null },
+        { "id": "v455", "hangul": "청바지", "romaji": "cheongbaji", "spanish": "Vaqueros / Jeans", "pos": "sustantivo", "polite": null },
+        { "id": "v456", "hangul": "치마", "romaji": "chima", "spanish": "Falda", "pos": "sustantivo", "polite": null },
+        { "id": "v457", "hangul": "원피스", "romaji": "wonpiseu", "spanish": "Vestido", "pos": "sustantivo", "polite": null },
+        { "id": "v458", "hangul": "스웨터", "romaji": "seuweteo", "spanish": "Suéter / Jersey", "pos": "sustantivo", "polite": null },
+        { "id": "v459", "hangul": "재킷", "romaji": "jaekit", "spanish": "Chaqueta / Americana", "pos": "sustantivo", "polite": null },
+        { "id": "v460", "hangul": "코트", "romaji": "koteu", "spanish": "Abrigo", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b10_t2",
+      "title": "10.2 Ropa Interior, Trajes y Calzado",
+      "words": [
+        { "id": "v461", "hangul": "양복", "romaji": "yangbok", "spanish": "Traje (formal)", "pos": "sustantivo", "polite": null },
+        { "id": "v462", "hangul": "한복", "romaji": "hanbok", "spanish": "Hanbok (traje tradicional coreano)", "pos": "sustantivo", "polite": null },
+        { "id": "v463", "hangul": "속옷", "romaji": "sogot", "spanish": "Ropa interior", "pos": "sustantivo", "polite": null },
+        { "id": "v464", "hangul": "잠옷", "romaji": "jamot", "spanish": "Pijama", "pos": "sustantivo", "polite": null },
+        { "id": "v465", "hangul": "수영복", "romaji": "suyeongbok", "spanish": "Bañador / Traje de baño", "pos": "sustantivo", "polite": null },
+        { "id": "v466", "hangul": "양말", "romaji": "yangmal", "spanish": "Calcetines", "pos": "sustantivo", "polite": null },
+        { "id": "v467", "hangul": "신발", "romaji": "sinbal", "spanish": "Calzado / Zapatos", "pos": "sustantivo", "polite": null },
+        { "id": "v468", "hangul": "운동화", "romaji": "undonghwa", "spanish": "Zapatillas deportivas", "pos": "sustantivo", "polite": null },
+        { "id": "v469", "hangul": "구두", "romaji": "gudu", "spanish": "Zapatos de vestir", "pos": "sustantivo", "polite": null },
+        { "id": "v470", "hangul": "슬리퍼", "romaji": "seullipeo", "spanish": "Zapatillas de casa / Chanclas", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b10_t3",
+      "title": "10.3 Accesorios y Complementos",
+      "words": [
+        { "id": "v471", "hangul": "모자", "romaji": "moja", "spanish": "Sombrero / Gorra", "pos": "sustantivo", "polite": null },
+        { "id": "v472", "hangul": "안경", "romaji": "angyeong", "spanish": "Gafas / Lentes", "pos": "sustantivo", "polite": null },
+        { "id": "v473", "hangul": "선글라스", "romaji": "seongeullaseu", "spanish": "Gafas de sol", "pos": "sustantivo", "polite": null },
+        { "id": "v474", "hangul": "목도리", "romaji": "mokdori", "spanish": "Bufanda", "pos": "sustantivo", "polite": null },
+        { "id": "v475", "hangul": "장갑", "romaji": "janggap", "spanish": "Guantes", "pos": "sustantivo", "polite": null },
+        { "id": "v476", "hangul": "넥타이", "romaji": "nektai", "spanish": "Corbata", "pos": "sustantivo", "polite": null },
+        { "id": "v477", "hangul": "벨트", "romaji": "belteu", "spanish": "Cinturón", "pos": "sustantivo", "polite": null },
+        { "id": "v478", "hangul": "지갑", "romaji": "jigap", "spanish": "Cartera / Billetera", "pos": "sustantivo", "polite": null },
+        { "id": "v479", "hangul": "반지", "romaji": "banji", "spanish": "Anillo", "pos": "sustantivo", "polite": null },
+        { "id": "v480", "hangul": "목걸이", "romaji": "mokgeori", "spanish": "Collar", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b10_t4",
+      "title": "10.4 Colores Básicos",
+      "words": [
+        { "id": "v481", "hangul": "색깔", "romaji": "saekkkal", "spanish": "Color", "pos": "sustantivo", "polite": null },
+        { "id": "v482", "hangul": "빨간색", "romaji": "ppalgansaek", "spanish": "Color rojo", "pos": "sustantivo", "polite": null },
+        { "id": "v483", "hangul": "파란색", "romaji": "paransaek", "spanish": "Color azul", "pos": "sustantivo", "polite": null },
+        { "id": "v484", "hangul": "노란색", "romaji": "noransaek", "spanish": "Color amarillo", "pos": "sustantivo", "polite": null },
+        { "id": "v485", "hangul": "초록색", "romaji": "choroksaek", "spanish": "Color verde", "pos": "sustantivo", "polite": null },
+        { "id": "v486", "hangul": "하얀색", "romaji": "hayansaek", "spanish": "Color blanco", "pos": "sustantivo", "polite": null },
+        { "id": "v487", "hangul": "검은색", "romaji": "geomeunsaek", "spanish": "Color negro", "pos": "sustantivo", "polite": null },
+        { "id": "v488", "hangul": "주황색", "romaji": "juhwangsaek", "spanish": "Color naranja", "pos": "sustantivo", "polite": null },
+        { "id": "v489", "hangul": "보라색", "romaji": "borasaek", "spanish": "Color morado / violeta", "pos": "sustantivo", "polite": null },
+        { "id": "v490", "hangul": "분홍색", "romaji": "bunhongsaek", "spanish": "Color rosa", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b10_t5",
+      "title": "10.5 Verbos de Vestimenta y Tallas",
+      "words": [
+        { "id": "v491", "hangul": "입다", "romaji": "ipda", "spanish": "Ponerse / Llevar (ropa)", "pos": "verbo", "polite": "입어요" },
+        { "id": "v492", "hangul": "신다", "romaji": "sinda", "spanish": "Calzarse / Llevar (zapatos/calcetines)", "pos": "verbo", "polite": "신어요" },
+        { "id": "v493", "hangul": "쓰다", "romaji": "sseuda", "spanish": "Ponerse / Llevar (sombrero/gafas)", "pos": "verbo", "polite": "써요" },
+        { "id": "v494", "hangul": "벗다", "romaji": "beotda", "spanish": "Quitarse (ropa/zapatos)", "pos": "verbo", "polite": "벗어요" },
+        { "id": "v495", "hangul": "매다", "romaji": "maeda", "spanish": "Atarse / Ponerse (corbata/cinturón)", "pos": "verbo", "polite": "매요" },
+        { "id": "v496", "hangul": "끼다", "romaji": "kkida", "spanish": "Ponerse (guantes/anillo)", "pos": "verbo", "polite": "껴요" },
+        { "id": "v497", "hangul": "갈아입다", "romaji": "garaipda", "spanish": "Cambiarse de ropa", "pos": "verbo", "polite": "갈아입어요" },
+        { "id": "v498", "hangul": "어울리다", "romaji": "eoullida", "spanish": "Quedar bien / Combinar", "pos": "verbo", "polite": "어울려요" },
+        { "id": "v499", "hangul": "사이즈", "romaji": "saijeu", "spanish": "Talla / Tamaño", "pos": "sustantivo", "polite": null },
+        { "id": "v500", "hangul": "유행", "romaji": "yuhaeng", "spanish": "Moda / Tendencia", "pos": "sustantivo", "polite": null }
+      ]
+    }
+  ]
+},
+{
+  "id": "t1_b11",
+  "title": "Bloque 11 · Cuerpo Humano, Salud y Farmacia",
+  "subtitle": "Partes del cuerpo, síntomas comunes, atención médica y medicamentos",
+  "topics": [
+    {
+      "id": "t1_b11_t1",
+      "title": "11.1 Cabeza y Cara",
+      "words": [
+        { "id": "v501", "hangul": "몸", "romaji": "mom", "spanish": "Cuerpo", "pos": "sustantivo", "polite": null },
+        { "id": "v502", "hangul": "머리", "romaji": "meori", "spanish": "Cabeza / Cabello", "pos": "sustantivo", "polite": null },
+        { "id": "v503", "hangul": "얼굴", "romaji": "eolgul", "spanish": "Cara / Rostro", "pos": "sustantivo", "polite": null },
+        { "id": "v504", "hangul": "눈", "romaji": "nun", "spanish": "Ojo", "pos": "sustantivo", "polite": null },
+        { "id": "v505", "hangul": "코", "romaji": "ko", "spanish": "Nariz", "pos": "sustantivo", "polite": null },
+        { "id": "v506", "hangul": "입", "romaji": "ip", "spanish": "Boca", "pos": "sustantivo", "polite": null },
+        { "id": "v507", "hangul": "귀", "romaji": "gwi", "spanish": "Oreja / Oído", "pos": "sustantivo", "polite": null },
+        { "id": "v508", "hangul": "이", "romaji": "i", "spanish": "Diente / Muela", "pos": "sustantivo", "polite": null },
+        { "id": "v509", "hangul": "목", "romaji": "mok", "spanish": "Cuello / Garganta", "pos": "sustantivo", "polite": null },
+        { "id": "v510", "hangul": "입술", "romaji": "ipsul", "spanish": "Labios", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b11_t2",
+      "title": "11.2 Extremidades y Tronco",
+      "words": [
+        { "id": "v511", "hangul": "어깨", "romaji": "eokkae", "spanish": "Hombro", "pos": "sustantivo", "polite": null },
+        { "id": "v512", "hangul": "팔", "romaji": "pal", "spanish": "Brazo", "pos": "sustantivo", "polite": null },
+        { "id": "v513", "hangul": "손", "romaji": "son", "spanish": "Mano", "pos": "sustantivo", "polite": null },
+        { "id": "v514", "hangul": "손가락", "romaji": "songarak", "spanish": "Dedo de la mano", "pos": "sustantivo", "polite": null },
+        { "id": "v515", "hangul": "배", "romaji": "bae", "spanish": "Estómago / Barriga", "pos": "sustantivo", "polite": null },
+        { "id": "v516", "hangul": "허리", "romaji": "heori", "spanish": "Cintura / Espalda baja", "pos": "sustantivo", "polite": null },
+        { "id": "v517", "hangul": "등", "romaji": "deung", "spanish": "Espalda", "pos": "sustantivo", "polite": null },
+        { "id": "v518", "hangul": "다리", "romaji": "dari", "spanish": "Pierna", "pos": "sustantivo", "polite": null },
+        { "id": "v519", "hangul": "무릎", "romaji": "mureup", "spanish": "Rodilla", "pos": "sustantivo", "polite": null },
+        { "id": "v520", "hangul": "발", "romaji": "bal", "spanish": "Pie", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b11_t3",
+      "title": "11.3 Enfermedades y Síntomas",
+      "words": [
+        { "id": "v521", "hangul": "건강", "romaji": "geongang", "spanish": "Salud", "pos": "sustantivo", "polite": null },
+        { "id": "v522", "hangul": "병", "romaji": "byeong", "spanish": "Enfermedad", "pos": "sustantivo", "polite": null },
+        { "id": "v523", "hangul": "감기", "romaji": "gamgi", "spanish": "Resfriado / Gripe", "pos": "sustantivo", "polite": null },
+        { "id": "v524", "hangul": "열", "romaji": "yeol", "spanish": "Fiebre / Temperatura", "pos": "sustantivo", "polite": null },
+        { "id": "v525", "hangul": "기침", "romaji": "gichim", "spanish": "Tos", "pos": "sustantivo", "polite": null },
+        { "id": "v526", "hangul": "콧물", "romaji": "konmul", "spanish": "Mucosidad / Moqueo", "pos": "sustantivo", "polite": null },
+        { "id": "v527", "hangul": "두통", "romaji": "dutong", "spanish": "Dolor de cabeza", "pos": "sustantivo", "polite": null },
+        { "id": "v528", "hangul": "복통", "romaji": "boktong", "spanish": "Dolor de estómago", "pos": "sustantivo", "polite": null },
+        { "id": "v529", "hangul": "상처", "romaji": "sangcheo", "spanish": "Herida / Corte", "pos": "sustantivo", "polite": null },
+        { "id": "v530", "hangul": "피", "romaji": "pi", "spanish": "Sangre", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b11_t4",
+      "title": "11.4 Farmacia y Tratamiento",
+      "words": [
+        { "id": "v531", "hangul": "약", "romaji": "yak", "spanish": "Medicamento / Medicina", "pos": "sustantivo", "polite": null },
+        { "id": "v532", "hangul": "감기약", "romaji": "gamgiyak", "spanish": "Medicina para el resfriado", "pos": "sustantivo", "polite": null },
+        { "id": "v533", "hangul": "소화제", "romaji": "sohwaje", "spanish": "Digestivo / Antiácido", "pos": "sustantivo", "polite": null },
+        { "id": "v534", "hangul": "진통제", "romaji": "jintongje", "spanish": "Analgésico / Calmante", "pos": "sustantivo", "polite": null },
+        { "id": "v535", "hangul": "주사", "romaji": "jusa", "spanish": "Inyección / Vacuna", "pos": "sustantivo", "polite": null },
+        { "id": "v536", "hangul": "처방전", "romaji": "cheobangjeon", "spanish": "Receta médica", "pos": "sustantivo", "polite": null },
+        { "id": "v537", "hangul": "진료", "romaji": "jillyo", "spanish": "Consulta médica", "pos": "sustantivo", "polite": null },
+        { "id": "v538", "hangul": "환자", "romaji": "hwanja", "spanish": "Paciente", "pos": "sustantivo", "polite": null },
+        { "id": "v539", "hangul": "내과", "romaji": "naegwa", "spanish": "Medicina interna / General", "pos": "sustantivo", "polite": null },
+        { "id": "v540", "hangul": "치과", "romaji": "chigwa", "spanish": "Dentista / Clínica dental", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b11_t5",
+      "title": "11.5 Verbos y Estados de Salud",
+      "words": [
+        { "id": "v541", "hangul": "아프다", "romaji": "apeuda", "spanish": "Doler / Estar enfermo", "pos": "adjetivo", "polite": "아파요" },
+        { "id": "v542", "hangul": "건강하다", "romaji": "geonganghada", "spanish": "Estar sano / saludable", "pos": "adjetivo", "polite": "건강해요" },
+        { "id": "v543", "hangul": "피곤하다", "romaji": "pigonhada", "spanish": "Estar cansado", "pos": "adjetivo", "polite": "피곤해요" },
+        { "id": "v544", "hangul": "졸리다", "romaji": "jollida", "spanish": "Tener sueño", "pos": "adjetivo", "polite": "졸려요" },
+        { "id": "v545", "hangul": "감기에 걸리다", "romaji": "gamgie geollida", "spanish": "Resfriarse / Coger un resfriado", "pos": "verbo", "polite": "감기에 걸려요" },
+        { "id": "v546", "hangul": "열이 나다", "romaji": "yeori nada", "spanish": "Tener fiebre", "pos": "verbo", "polite": "열이 나요" },
+        { "id": "v547", "hangul": "기침하다", "romaji": "gichimhada", "spanish": "Toser", "pos": "verbo", "polite": "기침해요" },
+        { "id": "v548", "hangul": "다치다", "romaji": "dachida", "spanish": "Lastimarse / Hacerse daño", "pos": "verbo", "polite": "다쳐요" },
+        { "id": "v549", "hangul": "낫다", "romaji": "natda", "spanish": "Recuperarse / Mejorar", "pos": "verbo", "polite": "나아요" },
+        { "id": "v550", "hangul": "치료하다", "romaji": "chiryohada", "spanish": "Curar / Tratar médicamente", "pos": "verbo", "polite": "치료해요" }
+      ]
+    }
+  ]
+},
+{
+  "id": "t1_b12",
+  "title": "Bloque 12 · Clima, Estaciones y Naturaleza",
+  "subtitle": "Estaciones del año, fenómenos meteorológicos, elementos naturales y adjetivos climáticos",
+  "topics": [
+    {
+      "id": "t1_b12_t1",
+      "title": "12.1 Estaciones y Clima General",
+      "words": [
+        { "id": "v551", "hangul": "계절", "romaji": "gyejeol", "spanish": "Estación del año", "pos": "sustantivo", "polite": null },
+        { "id": "v552", "hangul": "봄", "romaji": "bom", "spanish": "Primavera", "pos": "sustantivo", "polite": null },
+        { "id": "v553", "hangul": "여름", "romaji": "yeoreum", "spanish": "Verano", "pos": "sustantivo", "polite": null },
+        { "id": "v554", "hangul": "가을", "romaji": "gaeul", "spanish": "Otoño", "pos": "sustantivo", "polite": null },
+        { "id": "v555", "hangul": "겨울", "romaji": "gyeoul", "spanish": "Invierno", "pos": "sustantivo", "polite": null },
+        { "id": "v556", "hangul": "날씨", "romaji": "nalssi", "spanish": "Clima / Tiempo atmosférico", "pos": "sustantivo", "polite": null },
+        { "id": "v557", "hangul": "기온", "romaji": "gion", "spanish": "Temperatura (ambiental)", "pos": "sustantivo", "polite": null },
+        { "id": "v558", "hangul": "도", "romaji": "do", "spanish": "Grado (temperatura)", "pos": "sustantivo", "polite": null },
+        { "id": "v559", "hangul": "영하", "romaji": "yeongha", "spanish": "Bajo cero", "pos": "sustantivo", "polite": null },
+        { "id": "v560", "hangul": "일기예보", "romaji": "ilgiyebo", "spanish": "Pronóstico del tiempo", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b12_t2",
+      "title": "12.2 Fenómenos Meteorológicos",
+      "words": [
+        { "id": "v561", "hangul": "비", "romaji": "bi", "spanish": "Lluvia", "pos": "sustantivo", "polite": null },
+        { "id": "v562", "hangul": "눈", "romaji": "nun", "spanish": "Nieve", "pos": "sustantivo", "polite": null },
+        { "id": "v563", "hangul": "바람", "romaji": "baram", "spanish": "Viento", "pos": "sustantivo", "polite": null },
+        { "id": "v564", "hangul": "구름", "romaji": "gureum", "spanish": "Nube", "pos": "sustantivo", "polite": null },
+        { "id": "v565", "hangul": "하늘", "romaji": "haneul", "spanish": "Cielo", "pos": "sustantivo", "polite": null },
+        { "id": "v566", "hangul": "태양", "romaji": "taeyang", "spanish": "Sol", "pos": "sustantivo", "polite": null },
+        { "id": "v567", "hangul": "달", "romaji": "dal", "spanish": "Luna", "pos": "sustantivo", "polite": null },
+        { "id": "v568", "hangul": "별", "romaji": "byeol", "spanish": "Estrella", "pos": "sustantivo", "polite": null },
+        { "id": "v569", "hangul": "안개", "romaji": "angae", "spanish": "Niebla", "pos": "sustantivo", "polite": null },
+        { "id": "v570", "hangul": "태풍", "romaji": "taepung", "spanish": "Tifón / Huracán", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b12_t3",
+      "title": "12.3 Geografía y Naturaleza",
+      "words": [
+        { "id": "v571", "hangul": "자연", "romaji": "jayeon", "spanish": "Naturaleza", "pos": "sustantivo", "polite": null },
+        { "id": "v572", "hangul": "산", "romaji": "san", "spanish": "Montaña / Monte", "pos": "sustantivo", "polite": null },
+        { "id": "v573", "hangul": "바다", "romaji": "bada", "spanish": "Mar", "pos": "sustantivo", "polite": null },
+        { "id": "v574", "hangul": "강", "romaji": "gang", "spanish": "Río", "pos": "sustantivo", "polite": null },
+        { "id": "v575", "hangul": "호수", "romaji": "hosu", "spanish": "Lago", "pos": "sustantivo", "polite": null },
+        { "id": "v576", "hangul": "섬", "romaji": "seom", "spanish": "Isla", "pos": "sustantivo", "polite": null },
+        { "id": "v577", "hangul": "해변", "romaji": "haebyeon", "spanish": "Playa / Costa", "pos": "sustantivo", "polite": null },
+        { "id": "v578", "hangul": "숲", "romaji": "sup", "spanish": "Bosque", "pos": "sustantivo", "polite": null },
+        { "id": "v579", "hangul": "땅", "romaji": "ttang", "spanish": "Tierra / Suelo", "pos": "sustantivo", "polite": null },
+        { "id": "v580", "hangul": "돌", "romaji": "dol", "spanish": "Piedra / Roca", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b12_t4",
+      "title": "12.4 Plantas y Animales",
+      "words": [
+        { "id": "v581", "hangul": "나무", "romaji": "namu", "spanish": "Árbol / Madera", "pos": "sustantivo", "polite": null },
+        { "id": "v582", "hangul": "꽃", "romaji": "kkot", "spanish": "Flor", "pos": "sustantivo", "polite": null },
+        { "id": "v583", "hangul": "풀", "romaji": "pul", "spanish": "Hierba / Césped", "pos": "sustantivo", "polite": null },
+        { "id": "v584", "hangul": "잎", "romaji": "ip", "spanish": "Hoja (de planta)", "pos": "sustantivo", "polite": null },
+        { "id": "v585", "hangul": "동물", "romaji": "dongmul", "spanish": "Animal", "pos": "sustantivo", "polite": null },
+        { "id": "v586", "hangul": "개", "romaji": "gae", "spanish": "Perro", "pos": "sustantivo", "polite": null },
+        { "id": "v587", "hangul": "고양이", "romaji": "goyangi", "spanish": "Gato", "pos": "sustantivo", "polite": null },
+        { "id": "v588", "hangul": "새", "romaji": "sae", "spanish": "Pájaro / Ave", "pos": "sustantivo", "polite": null },
+        { "id": "v589", "hangul": "물고기", "romaji": "mulgogi", "spanish": "Pez", "pos": "sustantivo", "polite": null },
+        { "id": "v590", "hangul": "말", "romaji": "mal", "spanish": "Caballo", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b12_t5",
+      "title": "12.5 Adjetivos y Verbos del Clima",
+      "words": [
+        { "id": "v591", "hangul": "덥다", "romaji": "deopda", "spanish": "Hacer calor (clima)", "pos": "adjetivo", "polite": "더워요" },
+        { "id": "v592", "hangul": "춥다", "romaji": "chupda", "spanish": "Hacer frío (clima)", "pos": "adjetivo", "polite": "추워요" },
+        { "id": "v593", "hangul": "맑다", "romaji": "makda", "spanish": "Estar despejado / soleado", "pos": "adjetivo", "polite": "맑아요" },
+        { "id": "v594", "hangul": "흐리다", "romaji": "heurida", "spanish": "Estar nublado", "pos": "adjetivo", "polite": "흐려요" },
+        { "id": "v595", "hangul": "선선하다", "romaji": "seonseonhada", "spanish": "Ser fresco (clima agradable)", "pos": "adjetivo", "polite": "선선해요" },
+        { "id": "v596", "hangul": "쌀쌀하다", "romaji": "ssalssalhada", "spanish": "Hacer fresco / frío ligero", "pos": "adjetivo", "polite": "쌀쌀해요" },
+        { "id": "v597", "hangul": "비가 오다", "romaji": "biga oda", "spanish": "Llover", "pos": "verbo", "polite": "비가 와요" },
+        { "id": "v598", "hangul": "눈이 오다", "romaji": "nuni oda", "spanish": "Nevar", "pos": "verbo", "polite": "눈이 와요" },
+        { "id": "v599", "hangul": "바람이 불다", "romaji": "barami bulda", "spanish": "Soplar el viento / Hacer viento", "pos": "verbo", "polite": "바람이 불어요" },
+        { "id": "v600", "hangul": "피다", "romaji": "pida", "spanish": "Florecer / Abrirse (una flor)", "pos": "verbo", "polite": "펴요" }
+      ]
+    }
+  ]
+},
+{
+  "id": "t1_b13",
+  "title": "Bloque 13 · Ocio, Deportes, Viajes y Cultura",
+  "subtitle": "Pasatiempos, actividades deportivas, turismo, entretenimiento y verbos de ocio",
+  "topics": [
+    {
+      "id": "t1_b13_t1",
+      "title": "13.1 Hobbies y Tiempo Libre",
+      "words": [
+        { "id": "v601", "hangul": "취미", "romaji": "chwimi", "spanish": "Pasatiempo / Hobby", "pos": "sustantivo", "polite": null },
+        { "id": "v602", "hangul": "운동", "romaji": "undong", "spanish": "Ejercicio / Deporte", "pos": "sustantivo", "polite": null },
+        { "id": "v603", "hangul": "독서", "romaji": "dokseo", "spanish": "Lectura", "pos": "sustantivo", "polite": null },
+        { "id": "v604", "hangul": "여행", "romaji": "yeohaeng", "spanish": "Viaje", "pos": "sustantivo", "polite": null },
+        { "id": "v605", "hangul": "영화", "romaji": "yeonghwa", "spanish": "Película / Cine", "pos": "sustantivo", "polite": null },
+        { "id": "v606", "hangul": "음악", "romaji": "eumak", "spanish": "Música", "pos": "sustantivo", "polite": null },
+        { "id": "v607", "hangul": "게임", "romaji": "geim", "spanish": "Juego / Videojuego", "pos": "sustantivo", "polite": null },
+        { "id": "v608", "hangul": "그림", "romaji": "geurim", "spanish": "Dibujo / Cuadro / Pintura", "pos": "sustantivo", "polite": null },
+        { "id": "v609", "hangul": "노래", "romaji": "norae", "spanish": "Canción", "pos": "sustantivo", "polite": null },
+        { "id": "v610", "hangul": "춤", "romaji": "chum", "spanish": "Baile / Danza", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b13_t2",
+      "title": "13.2 Deportes y Actividades Físicas",
+      "words": [
+        { "id": "v611", "hangul": "축구", "romaji": "chukgu", "spanish": "Fútbol", "pos": "sustantivo", "polite": null },
+        { "id": "v612", "hangul": "야구", "romaji": "yagu", "spanish": "Béisbol", "pos": "sustantivo", "polite": null },
+        { "id": "v613", "hangul": "농구", "romaji": "nonggu", "spanish": "Baloncesto", "pos": "sustantivo", "polite": null },
+        { "id": "v614", "hangul": "수영", "romaji": "suyeong", "spanish": "Natación", "pos": "sustantivo", "polite": null },
+        { "id": "v615", "hangul": "등산", "romaji": "deungsan", "spanish": "Senderismo / Montañismo", "pos": "sustantivo", "polite": null },
+        { "id": "v616", "hangul": "태권도", "romaji": "taekwondo", "spanish": "Taekwondo", "pos": "sustantivo", "polite": null },
+        { "id": "v617", "hangul": "스키", "romaji": "seuki", "spanish": "Esquí", "pos": "sustantivo", "polite": null },
+        { "id": "v618", "hangul": "테니스", "romaji": "teniseu", "spanish": "Tenis", "pos": "sustantivo", "polite": null },
+        { "id": "v619", "hangul": "공", "romaji": "gong", "spanish": "Pelota / Balón", "pos": "sustantivo", "polite": null },
+        { "id": "v620", "hangul": "경기", "romaji": "gyeonggi", "spanish": "Partido / Competición", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b13_t3",
+      "title": "13.3 Viajes y Turismo",
+      "words": [
+        { "id": "v621", "hangul": "여권", "romaji": "yeogwon", "spanish": "Pasaporte", "pos": "sustantivo", "polite": null },
+        { "id": "v622", "hangul": "짐", "romaji": "jim", "spanish": "Equipaje / Maletas", "pos": "sustantivo", "polite": null },
+        { "id": "v623", "hangul": "여행지", "romaji": "yeohaengji", "spanish": "Destino turístico", "pos": "sustantivo", "polite": null },
+        { "id": "v624", "hangul": "기념품", "romaji": "ginyeompum", "spanish": "Recuerdo / Souvenir", "pos": "sustantivo", "polite": null },
+        { "id": "v625", "hangul": "입장권", "romaji": "ipjanggwon", "spanish": "Entrada / Boleto de acceso", "pos": "sustantivo", "polite": null },
+        { "id": "v626", "hangul": "안내소", "romaji": "annaeso", "spanish": "Oficina de información", "pos": "sustantivo", "polite": null },
+        { "id": "v627", "hangul": "관광", "romaji": "gwangwang", "spanish": "Turismo", "pos": "sustantivo", "polite": null },
+        { "id": "v628", "hangul": "휴가", "romaji": "hyuga", "spanish": "Vacaciones (laborales)", "pos": "sustantivo", "polite": null },
+        { "id": "v629", "hangul": "방학", "romaji": "banghak", "spanish": "Vacaciones escolares", "pos": "sustantivo", "polite": null },
+        { "id": "v630", "hangul": "외국", "romaji": "oeguk", "spanish": "Extranjero / País extranjero", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b13_t4",
+      "title": "13.4 Cultura, Arte y Entretenimiento",
+      "words": [
+        { "id": "v631", "hangul": "문화", "romaji": "munhwa", "spanish": "Cultura", "pos": "sustantivo", "polite": null },
+        { "id": "v632", "hangul": "공연", "romaji": "gongyeon", "spanish": "Espectáculo / Función", "pos": "sustantivo", "polite": null },
+        { "id": "v633", "hangul": "콘서트", "romaji": "konseoteu", "spanish": "Concierto", "pos": "sustantivo", "polite": null },
+        { "id": "v634", "hangul": "연극", "romaji": "yeongeuk", "spanish": "Obra de teatro", "pos": "sustantivo", "polite": null },
+        { "id": "v635", "hangul": "드라마", "romaji": "deurama", "spanish": "Serie / Telenovela", "pos": "sustantivo", "polite": null },
+        { "id": "v636", "hangul": "뉴스", "romaji": "nyuseu", "spanish": "Noticias / Telediario", "pos": "sustantivo", "polite": null },
+        { "id": "v637", "hangul": "방송", "romaji": "bangsong", "spanish": "Emisión / Programa de TV", "pos": "sustantivo", "polite": null },
+        { "id": "v638", "hangul": "피아노", "romaji": "piano", "spanish": "Piano", "pos": "sustantivo", "polite": null },
+        { "id": "v639", "hangul": "기타", "romaji": "gita", "spanish": "Guitarra", "pos": "sustantivo", "polite": null },
+        { "id": "v640", "hangul": "파티", "romaji": "pati", "spanish": "Fiesta", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b13_t5",
+      "title": "13.5 Verbos de Ocio y Viajes",
+      "words": [
+        { "id": "v641", "hangul": "운동하다", "romaji": "undonghada", "spanish": "Hacer ejercicio / deporte", "pos": "verbo", "polite": "운동해요" },
+        { "id": "v642", "hangul": "여행하다", "romaji": "yeohaenghada", "spanish": "Viajar", "pos": "verbo", "polite": "여행해요" },
+        { "id": "v643", "hangul": "수영하다", "romaji": "suyeonghada", "spanish": "Nadar", "pos": "verbo", "polite": "수영해요" },
+        { "id": "v644", "hangul": "등산하다", "romaji": "deungsanhada", "spanish": "Hacer senderismo / subir montañas", "pos": "verbo", "polite": "등산해요" },
+        { "id": "v645", "hangul": "춤추다", "romaji": "chumchuda", "spanish": "Bailar", "pos": "verbo", "polite": "춤춰요" },
+        { "id": "v646", "hangul": "구경하다", "romaji": "gugyeonghada", "spanish": "Hacer turismo / mirar escaparates", "pos": "verbo", "polite": "구경해요" },
+        { "id": "v647", "hangul": "출발하다", "romaji": "chulbalhada", "spanish": "Salir / Partir (de viaje)", "pos": "verbo", "polite": "출발해요" },
+        { "id": "v648", "hangul": "도착하다", "romaji": "dochakada", "spanish": "Llegar", "pos": "verbo", "polite": "도착해요" },
+        { "id": "v649", "hangul": "예약하다", "romaji": "yeyakada", "spanish": "Reservar", "pos": "verbo", "polite": "예약해요" },
+        { "id": "v650", "hangul": "초대하다", "romaji": "chodaehada", "spanish": "Invitar", "pos": "verbo", "polite": "초대해요" }
+      ]
+    }
+  ]
+},
+{
+  "id": "t1_b14",
+  "title": "Bloque 14 · Emociones, Estados y Cualidades II",
+  "subtitle": "Sentimientos, estados anímicos, grado de dificultad y rasgos de personalidad",
+  "topics": [
+    {
+      "id": "t1_b14_t1",
+      "title": "14.1 Emociones Positivas y Alegría",
+      "words": [
+        { "id": "v651", "hangul": "기쁘다", "romaji": "gippeuda", "spanish": "Estar contento / alegre", "pos": "adjetivo", "polite": "기뻐요" },
+        { "id": "v652", "hangul": "행복하다", "romaji": "haengbokada", "spanish": "Ser feliz", "pos": "adjetivo", "polite": "행복해요" },
+        { "id": "v653", "hangul": "즐겁다", "romaji": "jeulgeopda", "spanish": "Ser agradable / gozoso", "pos": "adjetivo", "polite": "즐거워요" },
+        { "id": "v654", "hangul": "고맙다", "romaji": "gomapda", "spanish": "Estar agradecido", "pos": "adjetivo", "polite": "고마워요" },
+        { "id": "v655", "hangul": "반갑다", "romaji": "bangapda", "spanish": "Alegrarse (de ver/conocer)", "pos": "adjetivo", "polite": "반가워요" },
+        { "id": "v656", "hangul": "설레다", "romaji": "seolleda", "spanish": "Estar emocionado / ilusionado", "pos": "verbo", "polite": "설레요" },
+        { "id": "v657", "hangul": "만족하다", "romaji": "manjokada", "spanish": "Estar satisfecho", "pos": "verbo", "polite": "만족해요" },
+        { "id": "v658", "hangul": "신나다", "romaji": "sinnada", "spanish": "Estar entusiasmado / animado", "pos": "verbo", "polite": "신나요" },
+        { "id": "v659", "hangul": "기분", "romaji": "gibun", "spanish": "Estado de ánimo / Humor", "pos": "sustantivo", "polite": null },
+        { "id": "v660", "hangul": "마음", "romaji": "maeum", "spanish": "Corazón / Mente / Sentimiento", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b14_t2",
+      "title": "14.2 Emociones Negativas y Preocupación",
+      "words": [
+        { "id": "v661", "hangul": "슬프다", "romaji": "seulpeuda", "spanish": "Estar triste", "pos": "adjetivo", "polite": "슬퍼요" },
+        { "id": "v662", "hangul": "화나다", "romaji": "hwanada", "spanish": "Estar enfadado / enojado", "pos": "verbo", "polite": "화나요" },
+        { "id": "v663", "hangul": "무섭다", "romaji": "museopda", "spanish": "Dar miedo / Tener miedo", "pos": "adjetivo", "polite": "무서워요" },
+        { "id": "v664", "hangul": "외롭다", "romaji": "oeropda", "spanish": "Sentirse solo", "pos": "adjetivo", "polite": "외로워요" },
+        { "id": "v665", "hangul": "부끄럽다", "romaji": "bukkeureopda", "spanish": "Tener vergüenza / Ser tímido", "pos": "adjetivo", "polite": "부끄러워요" },
+        { "id": "v666", "hangul": "미안하다", "romaji": "mianhada", "spanish": "Sentirlo / Pedir disculpas", "pos": "adjetivo", "polite": "미안해요" },
+        { "id": "v667", "hangul": "걱정하다", "romaji": "geokjeonghada", "spanish": "Preocuparse", "pos": "verbo", "polite": "걱정해요" },
+        { "id": "v668", "hangul": "놀라다", "romaji": "nollada", "spanish": "Sorprenderse / Asustarse", "pos": "verbo", "polite": "놀라요" },
+        { "id": "v669", "hangul": "울다", "romaji": "ulda", "spanish": "Llorar", "pos": "verbo", "polite": "울어요" },
+        { "id": "v670", "hangul": "웃다", "romaji": "utda", "spanish": "Reír / Sonreír", "pos": "verbo", "polite": "웃어요" }
+      ]
+    },
+    {
+      "id": "t1_b14_t3",
+      "title": "14.3 Estados Personales y Disponibilidad",
+      "words": [
+        { "id": "v671", "hangul": "바쁘다", "romaji": "bappeuda", "spanish": "Estar ocupado", "pos": "adjetivo", "polite": "바빠요" },
+        { "id": "v672", "hangul": "한가하다", "romaji": "hangahada", "spanish": "Estar libre / desocupado", "pos": "adjetivo", "polite": "한가해요" },
+        { "id": "v673", "hangul": "심심하다", "romaji": "simsimhada", "spanish": "Estar aburrido (sin nada que hacer)", "pos": "adjetivo", "polite": "심심해요" },
+        { "id": "v674", "hangul": "지루하다", "romaji": "jiruhada", "spanish": "Ser aburrido (tedioso)", "pos": "adjetivo", "polite": "지루해요" },
+        { "id": "v675", "hangul": "힘들다", "romaji": "himdeulda", "spanish": "Ser duro / agotador / cansado", "pos": "adjetivo", "polite": "힘들어요" },
+        { "id": "v676", "hangul": "배부르다", "romaji": "baebureuda", "spanish": "Estar lleno / satisfecho (de comida)", "pos": "adjetivo", "polite": "배불러요" },
+        { "id": "v677", "hangul": "안전하다", "romaji": "anjeonhada", "spanish": "Ser seguro", "pos": "adjetivo", "polite": "안전해요" },
+        { "id": "v678", "hangul": "위험하다", "romaji": "wiheomhada", "spanish": "Ser peligroso", "pos": "adjetivo", "polite": "위험해요" },
+        { "id": "v679", "hangul": "복잡하다", "romaji": "bokjapada", "spanish": "Ser complicado / estar concurrido", "pos": "adjetivo", "polite": "복잡해요" },
+        { "id": "v680", "hangul": "간단하다", "romaji": "gandanhada", "spanish": "Ser sencillo / simple", "pos": "adjetivo", "polite": "간단해요" }
+      ]
+    },
+    {
+      "id": "t1_b14_t4",
+      "title": "14.4 Dificultad, Interés y Certeza",
+      "words": [
+        { "id": "v681", "hangul": "어렵다", "romaji": "eoryeopda", "spanish": "Ser difícil", "pos": "adjetivo", "polite": "어려워요" },
+        { "id": "v682", "hangul": "쉽다", "romaji": "swipda", "spanish": "Ser fácil", "pos": "adjetivo", "polite": "쉬워요" },
+        { "id": "v683", "hangul": "재미있다", "romaji": "jaemiitda", "spanish": "Ser divertido / interesante", "pos": "adjetivo", "polite": "재미있어요" },
+        { "id": "v684", "hangul": "재미없다", "romaji": "jaemieopda", "spanish": "No ser divertido / ser aburrido", "pos": "adjetivo", "polite": "재미없어요" },
+        { "id": "v685", "hangul": "신기하다", "romaji": "singihada", "spanish": "Ser fascinante / sorprendente", "pos": "adjetivo", "polite": "신기해요" },
+        { "id": "v686", "hangul": "특별하다", "romaji": "teukbyeolhada", "spanish": "Ser especial", "pos": "adjetivo", "polite": "특별해요" },
+        { "id": "v687", "hangul": "평범하다", "romaji": "pyeongbeomhada", "spanish": "Ser común / normal", "pos": "adjetivo", "polite": "평범해요" },
+        { "id": "v688", "hangul": "가능하다", "romaji": "ganeunghada", "spanish": "Ser posible", "pos": "adjetivo", "polite": "가능해요" },
+        { "id": "v689", "hangul": "불가능하다", "romaji": "bulganeunghada", "spanish": "Ser imposible", "pos": "adjetivo", "polite": "불가능해요" },
+        { "id": "v690", "hangul": "맞다", "romaji": "matda", "spanish": "Ser correcto / acertar", "pos": "verbo", "polite": "맞아요" }
+      ]
+    },
+    {
+      "id": "t1_b14_t5",
+      "title": "14.5 Carácter y Cualidades Personales",
+      "words": [
+        { "id": "v691", "hangul": "착하다", "romaji": "chakhada", "spanish": "Ser bueno / bondadoso (persona)", "pos": "adjetivo", "polite": "착해요" },
+        { "id": "v692", "hangul": "성실하다", "romaji": "seongsilhada", "spanish": "Ser trabajador / responsable", "pos": "adjetivo", "polite": "성실해요" },
+        { "id": "v693", "hangul": "부지런하다", "romaji": "bujireonhada", "spanish": "Ser diligente / aplicado", "pos": "adjetivo", "polite": "부지런해요" },
+        { "id": "v694", "hangul": "게으르다", "romaji": "geeureuda", "spanish": "Ser perezoso / vago", "pos": "adjetivo", "polite": "게을러요" },
+        { "id": "v695", "hangul": "활발하다", "romaji": "hwalbalhada", "spanish": "Ser activo / extrovertido", "pos": "adjetivo", "polite": "활발해요" },
+        { "id": "v696", "hangul": "용감하다", "romaji": "yonggamhada", "spanish": "Ser valiente", "pos": "adjetivo", "polite": "용감해요" },
+        { "id": "v697", "hangul": "솔직하다", "romaji": "soljikhada", "spanish": "Ser sincero / franco", "pos": "adjetivo", "polite": "솔직해요" },
+        { "id": "v698", "hangul": "틀리다", "romaji": "teullida", "spanish": "Estar equivocado / ser incorrecto", "pos": "verbo", "polite": "틀려요" },
+        { "id": "v699", "hangul": "괜찮다", "romaji": "gwaenchanta", "spanish": "Estar bien / ser aceptable", "pos": "adjetivo", "polite": "괜찮아요" },
+        { "id": "v700", "hangul": "성격", "romaji": "seonggyeok", "spanish": "Personalidad / Carácter", "pos": "sustantivo", "polite": null }
+      ]
+    }
+  ]
+},
+{
+  "id": "t1_b15",
+  "title": "Bloque 15 · Verbos de Movimiento y Rutina III",
+  "subtitle": "Desplazamiento físico, postura, manipulación de objetos y acciones diarias",
+  "topics": [
+    {
+      "id": "t1_b15_t1",
+      "title": "15.1 Rutina Diaria y Descanso",
+      "words": [
+        { "id": "v701", "hangul": "일어나다", "romaji": "ireonada", "spanish": "Levantarse / Despertarse", "pos": "verbo", "polite": "일어나요" },
+        { "id": "v702", "hangul": "눕다", "romaji": "nupda", "spanish": "Acostarse / Tumbarse", "pos": "verbo", "polite": "누워요" },
+        { "id": "v703", "hangul": "앉다", "romaji": "anda", "spanish": "Sentarse", "pos": "verbo", "polite": "앉아요" },
+        { "id": "v704", "hangul": "서다", "romaji": "seoda", "spanish": "Estar de pie / Pararse", "pos": "verbo", "polite": "서요" },
+        { "id": "v705", "hangul": "살다", "romaji": "salda", "spanish": "Vivir / Residir", "pos": "verbo", "polite": "살아요" },
+        { "id": "v706", "hangul": "이사하다", "romaji": "isahada", "spanish": "Mudarse (de casa)", "pos": "verbo", "polite": "이사해요" },
+        { "id": "v707", "hangul": "준비하다", "romaji": "junbihada", "spanish": "Preparar / Prepararse", "pos": "verbo", "polite": "준비해요" },
+        { "id": "v708", "hangul": "시작하다", "romaji": "sijakada", "spanish": "Empezar / Comenzar", "pos": "verbo", "polite": "시작해요" },
+        { "id": "v709", "hangul": "끝나다", "romaji": "kkeunnada", "spanish": "Terminar / Acabarse", "pos": "verbo", "polite": "끝나요" },
+        { "id": "v710", "hangul": "결정하다", "romaji": "gyeoljeonghada", "spanish": "Decidir", "pos": "verbo", "polite": "결정해요" }
+      ]
+    },
+    {
+      "id": "t1_b15_t2",
+      "title": "15.2 Movimiento y Desplazamiento",
+      "words": [
+        { "id": "v711", "hangul": "걷다", "romaji": "geotda", "spanish": "Caminar / Andar", "pos": "verbo", "polite": "걸어요" },
+        { "id": "v712", "hangul": "뛰다", "romaji": "ttwida", "spanish": "Correr / Saltar", "pos": "verbo", "polite": "뛰어요" },
+        { "id": "v713", "hangul": "달리다", "romaji": "dallida", "spanish": "Correr (velocidad)", "pos": "verbo", "polite": "달려요" },
+        { "id": "v714", "hangul": "들어가다", "romaji": "deureogada", "spanish": "Entrar (alejándose)", "pos": "verbo", "polite": "들어가요" },
+        { "id": "v715", "hangul": "들어오다", "romaji": "deureooda", "spanish": "Entrar (acercándose)", "pos": "verbo", "polite": "들어와요" },
+        { "id": "v716", "hangul": "나가다", "romaji": "nagada", "spanish": "Salir (alejándose)", "pos": "verbo", "polite": "나가요" },
+        { "id": "v717", "hangul": "나오다", "romaji": "naoda", "spanish": "Salir (acercándose)", "pos": "verbo", "polite": "나와요" },
+        { "id": "v718", "hangul": "올라가다", "romaji": "ollagada", "spanish": "Subir (escaleras/cuesta)", "pos": "verbo", "polite": "올라가요" },
+        { "id": "v719", "hangul": "내려가다", "romaji": "naeryeogada", "spanish": "Bajar (escaleras/cuesta)", "pos": "verbo", "polite": "내려가요" },
+        { "id": "v720", "hangul": "돌아가다", "romaji": "doragada", "spanish": "Regresar / Volver", "pos": "verbo", "polite": "돌아가요" }
+      ]
+    },
+    {
+      "id": "t1_b15_t3",
+      "title": "15.3 Manipulación de Objetos y Puertas",
+      "words": [
+        { "id": "v721", "hangul": "열다", "romaji": "yeolda", "spanish": "Abrir", "pos": "verbo", "polite": "열어요" },
+        { "id": "v722", "hangul": "닫다", "romaji": "datda", "spanish": "Cerrar", "pos": "verbo", "polite": "닫아요" },
+        { "id": "v723", "hangul": "켜다", "romaji": "kyeoda", "spanish": "Encender (luz/aparato)", "pos": "verbo", "polite": "켜요" },
+        { "id": "v724", "hangul": "끄다", "romaji": "kkeuda", "spanish": "Apagar (luz/aparato)", "pos": "verbo", "polite": "꺼요" },
+        { "id": "v725", "hangul": "잡다", "romaji": "japda", "spanish": "Agarrar / Sujetar", "pos": "verbo", "polite": "잡아요" },
+        { "id": "v726", "hangul": "놓다", "romaji": "nota", "spanish": "Soltar / Poner / Dejar", "pos": "verbo", "polite": "놓아요" },
+        { "id": "v727", "hangul": "넣다", "romaji": "neota", "spanish": "Meter / Introducir", "pos": "verbo", "polite": "넣어요" },
+        { "id": "v728", "hangul": "꺼내다", "romaji": "kkeonaeda", "spanish": "Sacar (de dentro)", "pos": "verbo", "polite": "꺼내요" },
+        { "id": "v729", "hangul": "들다", "romaji": "deulda", "spanish": "Levantar / Sostener / Llevar en mano", "pos": "verbo", "polite": "들어요" },
+        { "id": "v730", "hangul": "누르다", "romaji": "nureuda", "spanish": "Pulsar / Presionar (botón)", "pos": "verbo", "polite": "눌러요" }
+      ]
+    },
+    {
+      "id": "t1_b15_t4",
+      "title": "15.4 Cambios de Estado y Tránsito",
+      "words": [
+        { "id": "v731", "hangul": "되다", "romaji": "doeda", "spanish": "Convertirse / Llegar a ser / Poder", "pos": "verbo", "polite": "돼요" },
+        { "id": "v732", "hangul": "생기다", "romaji": "saenggida", "spanish": "Surgir / Aparecer / Tener aspecto", "pos": "verbo", "polite": "생겨요" },
+        { "id": "v733", "hangul": "변하다", "romaji": "byeonhada", "spanish": "Cambiar / Transformarse", "pos": "verbo", "polite": "변해요" },
+        { "id": "v734", "hangul": "멈추다", "romaji": "meomchuda", "spanish": "Detenerse / Parar", "pos": "verbo", "polite": "멈춰요" },
+        { "id": "v735", "hangul": "지나다", "romaji": "jinada", "spanish": "Pasar (tiempo o lugar)", "pos": "verbo", "polite": "지나요" },
+        { "id": "v736", "hangul": "걸리다", "romaji": "geollida", "spanish": "Tardar (tiempo) / Colgar", "pos": "verbo", "polite": "걸려요" },
+        { "id": "v737", "hangul": "남다", "romaji": "namda", "spanish": "Quedar / Sobrar", "pos": "verbo", "polite": "남아요" },
+        { "id": "v738", "hangul": "모이다", "romaji": "moida", "spanish": "Reunirse / Juntarse", "pos": "verbo", "polite": "모여요" },
+        { "id": "v739", "hangul": "헤엄치다", "romaji": "heeomchida", "spanish": "Nadar (en agua)", "pos": "verbo", "polite": "헤엄쳐요" },
+        { "id": "v740", "hangul": "운전하다", "romaji": "unjeonhada", "spanish": "Conducir / Manejar", "pos": "verbo", "polite": "운전해요" }
+      ]
+    },
+    {
+      "id": "t1_b15_t5",
+      "title": "15.5 Acciones Cotidianas y Cuidado",
+      "words": [
+        { "id": "v741", "hangul": "가져가다", "romaji": "gajyeogada", "spanish": "Llevar (algo consigo)", "pos": "verbo", "polite": "가져가요" },
+        { "id": "v742", "hangul": "가져오다", "romaji": "gajyeooda", "spanish": "Traer (algo consigo)", "pos": "verbo", "polite": "가져와요" },
+        { "id": "v743", "hangul": "데려가다", "romaji": "deryeogada", "spanish": "Llevar (a alguien)", "pos": "verbo", "polite": "데려가요" },
+        { "id": "v744", "hangul": "데려오다", "romaji": "deryeooda", "spanish": "Traer (a alguien)", "pos": "verbo", "polite": "데려와요" },
+        { "id": "v745", "hangul": "버리다", "romaji": "beorida", "spanish": "Tirar / Desechar", "pos": "verbo", "polite": "버려요" },
+        { "id": "v746", "hangul": "고치다", "romaji": "gochida", "spanish": "Arreglar / Corregir / Reparar", "pos": "verbo", "polite": "고쳐요" },
+        { "id": "v747", "hangul": "자르다", "romaji": "jareuda", "spanish": "Cortar", "pos": "verbo", "polite": "잘라요" },
+        { "id": "v748", "hangul": "붙이다", "romaji": "buchida", "spanish": "Pegar / Adherir", "pos": "verbo", "polite": "붙여요" },
+        { "id": "v749", "hangul": "기르다", "romaji": "gireuda", "spanish": "Criar / Cultivar (mascota/planta)", "pos": "verbo", "polite": "길러요" },
+        { "id": "v750", "hangul": "사용하다", "romaji": "sayonghada", "spanish": "Usar / Utilizar", "pos": "verbo", "polite": "사용해요" }
+      ]
+    }
+  ]
+},
+{
+  "id": "t1_b16",
+  "title": "Bloque 16 · Demostrativos, Interrogativos y Conectores",
+  "subtitle": "Pronombres demostrativos, palabras interrogativas, adverbios de frecuencia y conectores básicos",
+  "topics": [
+    {
+      "id": "t1_b16_t1",
+      "title": "16.1 Demostrativos y Referencias Espaciales",
+      "words": [
+        { "id": "v751", "hangul": "이것", "romaji": "igeot", "spanish": "Esto (cerca del hablante)", "pos": "pronombre", "polite": null },
+        { "id": "v752", "hangul": "그것", "romaji": "geugeot", "spanish": "Eso (cerca del oyente)", "pos": "pronombre", "polite": null },
+        { "id": "v753", "hangul": "저것", "romaji": "jeogeot", "spanish": "Aquello (lejos de ambos)", "pos": "pronombre", "polite": null },
+        { "id": "v754", "hangul": "이거", "romaji": "igeo", "spanish": "Esto (coloquial)", "pos": "pronombre", "polite": null },
+        { "id": "v755", "hangul": "그거", "romaji": "geugeo", "spanish": "Eso (coloquial)", "pos": "pronombre", "polite": null },
+        { "id": "v756", "hangul": "저거", "romaji": "jeogeo", "spanish": "Aquello (coloquial)", "pos": "pronombre", "polite": null },
+        { "id": "v757", "hangul": "거기", "romaji": "geogi", "spanish": "Ahí", "pos": "pronombre", "polite": null },
+        { "id": "v758", "hangul": "저기", "romaji": "jeogi", "spanish": "Allí", "pos": "pronombre", "polite": null },
+        { "id": "v759", "hangul": "어디", "romaji": "eodi", "spanish": "Dónde", "pos": "pronombre", "polite": null },
+        { "id": "v760", "hangul": "이쪽", "romaji": "ijjok", "spanish": "Este lado / Por aquí", "pos": "sustantivo", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b16_t2",
+      "title": "16.2 Interrogativos y Pronombres Indefinidos",
+      "words": [
+        { "id": "v761", "hangul": "무엇", "romaji": "mueot", "spanish": "Qué (forma completa)", "pos": "pronombre", "polite": null },
+        { "id": "v762", "hangul": "왜", "romaji": "wae", "spanish": "Por qué", "pos": "adverbio", "polite": null },
+        { "id": "v763", "hangul": "어떻게", "romaji": "eotteoke", "spanish": "Cómo / De qué manera", "pos": "adverbio", "polite": null },
+        { "id": "v764", "hangul": "어떤", "romaji": "eotteon", "spanish": "Qué tipo de / Cuál", "pos": "adjetivo", "polite": null },
+        { "id": "v765", "hangul": "어느", "romaji": "eoneu", "spanish": "Cuál (entre opciones)", "pos": "pronombre", "polite": null },
+        { "id": "v766", "hangul": "얼마", "romaji": "eolma", "spanish": "Cuánto (precio/cantidad)", "pos": "sustantivo", "polite": null },
+        { "id": "v767", "hangul": "얼마나", "romaji": "eolmana", "spanish": "Cuánto / Qué tan", "pos": "adverbio", "polite": null },
+        { "id": "v768", "hangul": "모두", "romaji": "modu", "spanish": "Todos / Todo", "pos": "adverbio", "polite": null },
+        { "id": "v769", "hangul": "다른", "romaji": "dareun", "spanish": "Otro / Diferente", "pos": "adjetivo", "polite": null },
+        { "id": "v770", "hangul": "아무것도", "romaji": "amugeotdo", "spanish": "Nada (con verbo negativo)", "pos": "pronombre", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b16_t3",
+      "title": "16.3 Adverbios de Frecuencia y Secuencia",
+      "words": [
+        { "id": "v771", "hangul": "항상", "romaji": "hangsang", "spanish": "Siempre", "pos": "adverbio", "polite": null },
+        { "id": "v772", "hangul": "자주", "romaji": "jaju", "spanish": "A menudo / Frecuentemente", "pos": "adverbio", "polite": null },
+        { "id": "v773", "hangul": "가끔", "romaji": "gakkeum", "spanish": "A veces / De vez en cuando", "pos": "adverbio", "polite": null },
+        { "id": "v774", "hangul": "보통", "romaji": "botong", "spanish": "Normalmente / Por lo general", "pos": "adverbio", "polite": null },
+        { "id": "v775", "hangul": "별로", "romaji": "byeollo", "spanish": "No mucho / Poco (con negación)", "pos": "adverbio", "polite": null },
+        { "id": "v776", "hangul": "전혀", "romaji": "jeonhyeo", "spanish": "En absoluto / Nunca (con negación)", "pos": "adverbio", "polite": null },
+        { "id": "v777", "hangul": "다시", "romaji": "dasi", "spanish": "Otra vez / De nuevo", "pos": "adverbio", "polite": null },
+        { "id": "v778", "hangul": "또", "romaji": "tto", "spanish": "Además / Otra vez", "pos": "adverbio", "polite": null },
+        { "id": "v779", "hangul": "벌써", "romaji": "beolsseo", "spanish": "Ya (antes de lo esperado)", "pos": "adverbio", "polite": null },
+        { "id": "v780", "hangul": "아직", "romaji": "ajik", "spanish": "Todavía / Aún", "pos": "adverbio", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b16_t4",
+      "title": "16.4 Adverbios de Cantidad, Grado y Modo",
+      "words": [
+        { "id": "v781", "hangul": "아주", "romaji": "aju", "spanish": "Muy", "pos": "adverbio", "polite": null },
+        { "id": "v782", "hangul": "매우", "romaji": "maeu", "spanish": "Muy / Sumamente", "pos": "adverbio", "polite": null },
+        { "id": "v783", "hangul": "너무", "romaji": "neomu", "spanish": "Demasiado / Muchísimo", "pos": "adverbio", "polite": null },
+        { "id": "v784", "hangul": "정말", "romaji": "jeongmal", "spanish": "Realmente / De verdad", "pos": "adverbio", "polite": null },
+        { "id": "v785", "hangul": "조금", "romaji": "jogeum", "spanish": "Un poco", "pos": "adverbio", "polite": null },
+        { "id": "v786", "hangul": "많이", "romaji": "mani", "spanish": "Mucho", "pos": "adverbio", "polite": null },
+        { "id": "v787", "hangul": "제일", "romaji": "jeil", "spanish": "El más (superlativo)", "pos": "adverbio", "polite": null },
+        { "id": "v788", "hangul": "같이", "romaji": "gachi", "spanish": "Juntos", "pos": "adverbio", "polite": null },
+        { "id": "v789", "hangul": "빨리", "romaji": "ppalli", "spanish": "Rápido / Deprisa", "pos": "adverbio", "polite": null },
+        { "id": "v790", "hangul": "천천히", "romaji": "cheoncheonhi", "spanish": "Despacio / Lentamente", "pos": "adverbio", "polite": null }
+      ]
+    },
+    {
+      "id": "t1_b16_t5",
+      "title": "16.5 Conectores Básicos y Negación",
+      "words": [
+        { "id": "v791", "hangul": "그리고", "romaji": "geurigo", "spanish": "Y / Además", "pos": "partícula/conector", "polite": null },
+        { "id": "v792", "hangul": "하지만", "romaji": "hajiman", "spanish": "Pero / Sin embargo", "pos": "partícula/conector", "polite": null },
+        { "id": "v793", "hangul": "그러나", "romaji": "geureona", "spanish": "Sin embargo (formal)", "pos": "partícula/conector", "polite": null },
+        { "id": "v794", "hangul": "그런데", "romaji": "geureonde", "spanish": "Por cierto / Pero", "pos": "partícula/conector", "polite": null },
+        { "id": "v795", "hangul": "그래서", "romaji": "geuraeseo", "spanish": "Por eso / Así que", "pos": "partícula/conector", "polite": null },
+        { "id": "v796", "hangul": "그러면", "romaji": "geureomyeon", "spanish": "Entonces / En ese caso", "pos": "partícula/conector", "polite": null },
+        { "id": "v797", "hangul": "또는", "romaji": "ttoneun", "spanish": "O / O bien", "pos": "partícula/conector", "polite": null },
+        { "id": "v798", "hangul": "왜냐하면", "romaji": "waenyahamyeon", "spanish": "Porque", "pos": "partícula/conector", "polite": null },
+        { "id": "v799", "hangul": "안", "romaji": "an", "spanish": "No (negación simple)", "pos": "adverbio", "polite": null },
+        { "id": "v800", "hangul": "못", "romaji": "mot", "spanish": "No poder (imposibilidad)", "pos": "adverbio", "polite": null }
+      ]
+    }
+  ]
+}
   ]
 }
